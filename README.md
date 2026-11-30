@@ -15,16 +15,27 @@ Sprint 2 Week 4
   <br>
   <img src="../Elize-WA-Paddenburg/readme-images/Formulier werkt! Bewijs.png" alt="Formulier werkt" width="300">
   <br>
+  <u>Cookie analyse</u>
+  <br>
+  <img src="../Elize-WA-Paddenburg/readme-images/Cookie consent analyse.jpg" alt="Cookie consent analuse" width="300">
+  <br>
   <u>Hulpbronnen</u>
   <br>
   - https://web.dev/learn/html/semantic-html
   - https://www.w3schools.com/tags/ref_byfunc.asp
     <br><br>
     <u>Check out</u>
-  - Wat zijn HTML landmark role elements?
-  - Wat zijn heading elementen en hoe horen deze 'genest' te worden?
-  - Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
+  - Wat zijn HTML landmark role elements? <br>
+    Het zijn elementen die duidelijk maken wat voor informatie er op de website staat. Zoals header, main, sections, h1, h2, p. Zo weten mensen die niet goed kunnen zien ook beter wat een website inhoud. Anders hebben ze geen idee.
+  - Wat zijn heading elementen en hoe horen deze 'genest' te worden?<br>
+    Bovenaan de website en als je de CSS aanpast dan pas je alles aan. Je kan de elementen daarin niet apart positioneren. Het is ook bedoeld om meteen te kunnen zien waar de website over gaat.
+  - Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.<br>
+    Het is me wel opgevallen dat er heel veel gebeurt met je data en dat het vaak niet goed uitgelegd wordt. Voortaan wil ik meer de tijd nemen om door te nemen wat er met mijn data gebeurt en zo min mogelijk toestemming geven.
     <br><br>
+
+<u>Voortgangsgesprek Sprint 1</u>
+<br>
+
     <u>huiswerk</u>
 
 <br><br>
