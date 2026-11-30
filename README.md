@@ -19,6 +19,13 @@ Sprint 2 Week 4
   <br>
   - https://web.dev/learn/html/semantic-html
   - https://www.w3schools.com/tags/ref_byfunc.asp
+    <br><br>
+    <u>Check out</u>
+  - Wat zijn HTML landmark role elements?
+  - Wat zijn heading elementen en hoe horen deze 'genest' te worden?
+  - Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
+    <br><br>
+    <u>huiswerk</u>
 
 <br><br>
 **_27 November - Huiswerk_**
