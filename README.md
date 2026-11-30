@@ -1,8 +1,11 @@
 **_30 November - Huiswerk_**
 <br>
+Sprint 2 Week 4
+<br>
 <u>Stand up</u>
 
 - Ik heb nog geen feedback gehad vrijdag omdat ik ziek was. Ik zal er vandaag achteraan gaan!
+- Standup: waar je tegenaan loopt, wat je nog moet doen en waar je hulp bij nodig hebt bespreken met medestudenten.
   <br><br>
 
 **_27 November - Huiswerk_**
