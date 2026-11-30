@@ -1,13 +1,26 @@
 **_30 November - Huiswerk_**
 <br>
 Sprint 2 Week 4
-<br>
+<br><br>
 <u>Stand up</u>
 
 - Ik heb nog geen feedback gehad vrijdag omdat ik ziek was. Ik zal er vandaag achteraan gaan!
 - Standup: waar je tegenaan loopt, wat je nog moet doen en waar je hulp bij nodig hebt bespreken met medestudenten.
-  <br><br>
+  <br>
+  <u>Formulier gemaakt</u>
+  <br>
+  Gedaan met web3forms.com
+  <br>
+  <img src="../Elize-WA-Paddenburg/readme-images/Formulier op digital garden.png" alt="Formulier op digital garden" width="300">
+  <br>
+  <img src="../Elize-WA-Paddenburg/readme-images/Formulier werkt! Bewijs.png" alt="Formulier werkt" width="300">
+  <br>
+  <u>Hulpbronnen</u>
+  <br>
+  - https://web.dev/learn/html/semantic-html
+  - https://www.w3schools.com/tags/ref_byfunc.asp
 
+<br><br>
 **_27 November - Huiswerk_**
 <br>
 <u>Zelfevaluatie</u>
