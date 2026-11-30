@@ -1,3 +1,10 @@
+**_30 November - Huiswerk_**
+<br>
+<u>Stand up</u>
+
+- Ik heb nog geen feedback gehad vrijdag omdat ik ziek was. Ik zal er vandaag achteraan gaan!
+  <br><br>
+
 **_27 November - Huiswerk_**
 <br>
 <u>Zelfevaluatie</u>
