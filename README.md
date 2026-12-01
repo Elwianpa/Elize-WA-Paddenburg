@@ -25,6 +25,21 @@ Speech bubble idee:
   Divs mogen wel wanneer de informatie niet belangrijk is voor de pagina. Styling dat niks betekent en wat je kan uitleggen.
   <br><br>
 
+  <u>Practica mooi formulier maken</u>
+  <br>
+  <img src="../Elize-WA-Paddenburg/readme-images/Formulier maken.png" alt="Formulier op digital garden mooier gemaakt" width="300">
+  <br><br>
+
+<u>Gelezen en gekeken</u>
+<br>
+https://www.youtube.com/watch?v=9CEtqnPdWoI <br>
+https://www.youtube.com/watch?v=2aZ8f-tRVIU <br>
+https://www.uxdesigninstitute.com/blog/what-are-dark-patterns-in-ux/ <br>
+https://www.nngroup.com/articles/deceptive-patterns/ <br>
+Ik heb hiervan meegekregen dat het mogelijk is per ongeluk een dark pattern toe te passen door de prijs vergeten erin te zetten of bepaalde voorkeursopties al aan te hebben staan. Perongeluk de gebruikers erin te luizen omdat het niet goed te lezen is of verstopt staat. Bijvoorbeeld dat de cookies ook niet goed uitgelegd zijn en door de knop om alles aan te zetten, er heel erg uit te laten springen, zodat mensen het verwarren met de normale "opties opslaan knop".
+
+<br><br>
+
 **_30 November - Huiswerk_**
 <br>
 Sprint 2 Week 4
