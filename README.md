@@ -1,3 +1,30 @@
+**_01 December - Huiswerk_**
+<br>
+<u>Voortgangsgesprek Sprint 1</u>
+Feedback <br>
+https://github.com/Elwianpa/Elize-WA-Paddenburg inleveren in plaats van normale link. <br>
+Speech bubble idee:
+
+- Border shape (chrome)
+- Clip art (alles) <br>
+  Vw element (responsive)
+  <br><br>
+  Onderwerp → alles moet over onderwerp gaan. Vormgeving.
+  Zoey: light mode: lief, dark mode: rage, dingen kapot maken. Lettertype, kleur, alles aanpassen.
+  Een pagina: coole interacties, meer details (je mag 1 pagina maken maar ook meer.)
+  Goed op weg, maar er is wel wat werk aan de winkel.
+  Plek om bronnen weer te geven op de website.
+  <br><br>
+  Door Sanne geschreven:
+  Houd het bij één onderwerp - en diep dat uit (maak het geen algemene oppervlakkige website over elize).
+  <br>
+  Je ideeen over de vormgeving zijn interessanter dan wat er nu is
+  kies voor een stijl en voer die overal door.
+  Er zijn allemaal leuke css technieken om vreemde vormen te maken en effecten toe te passen --> laat je in je ideeen niet beperken --> vraag of en hoe iets kan voordat je je idee afzwakt.
+  <br>
+  Divs mogen wel wanneer de informatie niet belangrijk is voor de pagina. Styling dat niks betekent en wat je kan uitleggen.
+  <br><br>
+
 **_30 November - Huiswerk_**
 <br>
 Sprint 2 Week 4
@@ -32,29 +59,22 @@ Sprint 2 Week 4
   - Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.<br>
     Het is me wel opgevallen dat er heel veel gebeurt met je data en dat het vaak niet goed uitgelegd wordt. Voortaan wil ik meer de tijd nemen om door te nemen wat er met mijn data gebeurt en zo min mogelijk toestemming geven.
     <br><br>
-
-<u>Voortgangsgesprek Sprint 1</u>
-<br>
-
-    <u>huiswerk</u>
-
-<br><br>
-**_27 November - Huiswerk_**
-<br>
-<u>Zelfevaluatie</u>
-<br>
-<img src="../Elize-WA-Paddenburg/readme-images/Zelfevaluatie formulier.jpg" alt="Zelfevaluatie 1" width="300">
-<br><br>
-<u>Retrospect 1</u>
-<br>
-<img src="../Elize-WA-Paddenburg/readme-images/Retrospect 1-2.jpg" alt="Retrospect 1-2" width="300">
-<br>
-<img src="../Elize-WA-Paddenburg/readme-images/Retrospect 3.jpg" alt="Retrospect 3" width="300">
-<br>
-<img src="../Elize-WA-Paddenburg/readme-images/Retrospect 4.jpg" alt="Retrospect 4" width="300">
-<br>
-<img src="../Elize-WA-Paddenburg/readme-images/Retrospect 5.jpg" alt="Retrospect 5" width="300">
-<br>
+    **_27 November - Huiswerk_**
+    <br>
+    <u>Zelfevaluatie</u>
+    <br>
+    <img src="../Elize-WA-Paddenburg/readme-images/Zelfevaluatie formulier.jpg" alt="Zelfevaluatie 1" width="300">
+    <br><br>
+    <u>Retrospect 1</u>
+    <br>
+    <img src="../Elize-WA-Paddenburg/readme-images/Retrospect 1-2.jpg" alt="Retrospect 1-2" width="300">
+    <br>
+    <img src="../Elize-WA-Paddenburg/readme-images/Retrospect 3.jpg" alt="Retrospect 3" width="300">
+    <br>
+    <img src="../Elize-WA-Paddenburg/readme-images/Retrospect 4.jpg" alt="Retrospect 4" width="300">
+    <br>
+    <img src="../Elize-WA-Paddenburg/readme-images/Retrospect 5.jpg" alt="Retrospect 5" width="300">
+    <br>
 
 Wat belangrijke punten:
 
