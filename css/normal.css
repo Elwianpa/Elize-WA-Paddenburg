@@ -161,10 +161,6 @@ h1:nth-of-type(1)::after {
 * MARK: Section Bubbles
 **************************/
 
-/**************************
-* MARK: Section Bubbles
-**************************/
-
 .bubble-nav {
   display: flex;
   justify-content: center;
@@ -211,4 +207,78 @@ h1:nth-of-type(1)::after {
 .bubble-nav li a:hover {
   transform: translate(3px, 3px);
   box-shadow: 2px 2px 0 var(--bubbleshadow);
+}
+
+/**************************
+* MARK: Custom properties form
+**************************/
+
+html {
+  --bg-invalid: lightpink;
+  --bg-valid: yellow;
+  --highlight-valid: green;
+  --highlight-invalid: deeppink;
+}
+
+/**************************
+* MARK: Section Form
+**************************/
+form {
+  max-width: 30em;
+}
+
+label {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+
+label:has(input[type="checkbox"]) {
+  display: flex;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: deeppink;
+}
+
+input,
+textarea {
+  font: inherit;
+  border: 1px solid deeppink;
+}
+
+fieldset {
+  border-radius: 2em;
+  padding: 1em;
+  background: var(--bubble);
+  margin-block-end: 1em;
+}
+
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  border-radius: 2em;
+  font-weight: bold;
+}
+
+input:hover,
+textarea:hover,
+button:hover {
+  outline: 0.2em solid deeppink;
+  outline-offset: 0.2em;
+}
+
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
 }
