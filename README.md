@@ -16,7 +16,8 @@
 
   <u>Spiekbrief shortcuts</u>
   <br>
-
+  <img src="../Elize-WA-Paddenburg/readme-images/Spiekbrief narrator en keyboard controls.png" alt="Spiekbrief narrator en keyboard controls" width="300">
+  <br>Voor nu is dit het lijstje, maar het wordt nog meer als ik ga oefenen met websites navigeren met alleen toetsenbord.<br>
   <u>Opdracht: wireframes en wireflows verbeteren van booking.com</u>
   <br> Om dark patterns te herkennen en weg te werken.
   <br>
