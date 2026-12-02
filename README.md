@@ -1,9 +1,37 @@
-**_01 December - Huiswerk_**
+**_02 December - Huiswerk_**
 <br>
-<u>Voortgangsgesprek Sprint 1</u>
-Feedback <br>
-https://github.com/Elwianpa/Elize-WA-Paddenburg inleveren in plaats van normale link. <br>
-Speech bubble idee:
+<u>Check out</u>
+<br>
+
+- Wat is een wireflow en wat heb je er aan? <br>
+  Je kan daardoor ontwerpen wat de volgende stap is als je ergens op klikt.
+- Wat zijn dark UX patterns? Geef drie voorbeelden... <br>
+  "Nog maar 1 over!", "deze sale eindigt over 10min", het moeilijk maken om een abbonnement op te zeggen.
+  <br><br>
+  <u>Tips/voorwaarden</u>
+  - "Show headers" moet goed werken
+  - Goed door website zonder muis kunnen navigeren (tab)
+  - Voice: Nederlandse en Engelse stem hebben (narrator)
+    <br><br>
+
+  <u>Spiekbrief shortcuts</u>
+  <br>
+
+  <u>Opdracht: wireframes en wireflows verbeteren van booking.com</u>
+  <br> Om dark patterns te herkennen en weg te werken.
+  <br>
+  <img src="../Elize-WA-Paddenburg/readme-images/NS wireflow.jpg" alt="Wireflow booking.com, hoe het nu is." width="300">
+  <br>Hoe het nu is (meest rechter schets is van mij)<br>
+  <img src="../Elize-WA-Paddenburg/readme-images/NS wireflow verbetering.jpg" alt="Wireflow booking.com, verbetering" width="300">
+  <br>Hoe wij het zouden verbeteren. (meest rechter schets is van mij)
+
+  <br><br>
+  **_01 December - Huiswerk_**
+  <br>
+  <u>Voortgangsgesprek Sprint 1</u>
+  Feedback <br>
+  https://github.com/Elwianpa/Elize-WA-Paddenburg inleveren in plaats van normale link. <br>
+  Speech bubble idee:
 
 - Border shape (chrome)
 - Clip art (alles) <br>
