@@ -83,7 +83,7 @@ body {
   font-family: open-sans, comic-relief, system-ui;
   margin: --whitespace-s;
   /* background voor de body */
-  background-image: url("../readme-images/Definitieve schets V2 1.svg");
+
   /* jouw kleurtjes en styling */
   background-color: var(--background);
   background-image: radial-gradient(var(--dots) 2px, transparent 1.5px);
