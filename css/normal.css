@@ -34,6 +34,7 @@ html {
   --header-color: light-dark(#f75211, #200137);
   --header-text: light-dark(#200137, #f75211);
   --header-hover: light-dark(#ffff, deeppink);
+  --radiobutton: light-dark(yellow, #663399);
 }
 
 html:has([value="light-theme"]:checked) {
@@ -137,9 +138,6 @@ nav a:hover {
 
 label {
   font-family: "Geist";
-}
-
-label {
   cursor: pointer;
   font-size: 24px;
   padding: 8px;
@@ -148,7 +146,11 @@ label {
 
 /* Highlight selected emoji */
 label:has(input:checked) {
-  background: #ddd;
+  background: var(--radiobutton);
+}
+
+label:hover {
+  background: var(--header-hover);
 }
 
 /**************************
