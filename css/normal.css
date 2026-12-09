@@ -138,6 +138,8 @@ nav a:hover {
 }
 
 label {
+  display: flex;
+  align-items: center;
   font-family: "Geist";
   cursor: pointer;
   font-size: 24px;
