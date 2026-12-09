@@ -29,12 +29,13 @@ html {
   --color: light-dark(Indigo, Lavender);
   --border-color: light-dark(#f8f8ff, #663399);
   --color-h2: light-dark(MediumVioletRed, HotPink);
-  --bubble: light-dark(#fd9268, #fd9268);
-  --bubble-shadow: light-dark(#bb444a, #bb444a);
   --header-color: light-dark(#f75211, #200137);
   --header-text: light-dark(#200137, #f75211);
   --header-hover: light-dark(#ffff, deeppink);
   --radiobutton: light-dark(yellow, #663399);
+  --link-color: light-dark(deeppink, deeppink);
+  --card-color: light-dark(#ffff, #200137);
+  --card-stroke: light-dark(#f75211, #f75211);
 }
 
 html:has([value="light-theme"]:checked) {
@@ -95,6 +96,7 @@ body {
   border-color: var(--border-color);
 }
 
+/*Iets wel fuctioneel houden maar verstoppen, met narrator hoor je het wel*/
 .visually-hidden {
   clip: rect(0 0 0 0);
   clip-path: inset(50%);
@@ -248,7 +250,8 @@ h1:nth-of-type(1)::after {
   }
 
   li {
-    background: var(--bubble);
+    background: var(--card-color);
+    border: 0.5em solid var(--card-stroke);
     display: grid;
     column-gap: 1em;
     grid-template-columns: 1fr; /*8em vaste ruimte, rest beschikbare ruimte in delen*/
@@ -288,6 +291,7 @@ h1:nth-of-type(1)::after {
 
   a {
     justify-self: end;
+    color: var(--link-color);
     /*media query*/
     @media (width > 56em) {
       /*normaal 28, is nu 56 voor testen op beeldscherm. var werkt niet in @media*/
