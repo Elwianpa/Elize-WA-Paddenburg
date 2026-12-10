@@ -216,7 +216,10 @@ html {
 
 </details>
 
-**_02 December - Huiswerk_**
+<details>
+<summary>02 dec Sprint 2</summary>
+<br>
+**_2 December - Huiswerk_**
 <br>
 <u>Check out</u>
 <br>
@@ -243,14 +246,19 @@ html {
   <br>Hoe het nu is (meest rechter schets is van mij)<br>
   <img src="../Elize-WA-Paddenburg/readme-images/NS wireflow verbetering.jpg" alt="Wireflow booking.com, verbetering" width="300">
   <br>Hoe wij het zouden verbeteren. (meest rechter schets is van mij)
+    </details>
 
-  <br><br>
-  **_01 December - Huiswerk_**
+      <details>
+
+    <summary>01 dec Sprint 2</summary>
   <br>
-  <u>Voortgangsgesprek Sprint 1</u>
-  Feedback <br>
-  https://github.com/Elwianpa/Elize-WA-Paddenburg inleveren in plaats van normale link. <br>
-  Speech bubble idee:
+  **_1 December - Huiswerk_**
+  <br><br>
+
+<u>Voortgangsgesprek Sprint 1</u>
+Feedback <br>
+https://github.com/Elwianpa/Elize-WA-Paddenburg inleveren in plaats van normale link. <br>
+Speech bubble idee:
 
 - Border shape (chrome)
 - Clip art (alles) <br>
@@ -285,7 +293,11 @@ https://www.uxdesigninstitute.com/blog/what-are-dark-patterns-in-ux/ <br>
 https://www.nngroup.com/articles/deceptive-patterns/ <br>
 Ik heb hiervan meegekregen dat het mogelijk is per ongeluk een dark pattern toe te passen door de prijs vergeten erin te zetten of bepaalde voorkeursopties al aan te hebben staan. Perongeluk de gebruikers erin te luizen omdat het niet goed te lezen is of verstopt staat. Bijvoorbeeld dat de cookies ook niet goed uitgelegd zijn en door de knop om alles aan te zetten, er heel erg uit te laten springen, zodat mensen het verwarren met de normale "opties opslaan knop".
 
-<br><br>
+</details>
+
+<details>
+<summary>30 nov sprint 2</summary>
+<br>
 
 **_30 November - Huiswerk_**
 <br>
@@ -319,9 +331,14 @@ Sprint 2 Week 4
   - Wat zijn heading elementen en hoe horen deze 'genest' te worden?<br>
     Bovenaan de website en als je de CSS aanpast dan pas je alles aan. Je kan de elementen daarin niet apart positioneren. Het is ook bedoeld om meteen te kunnen zien waar de website over gaat.
   - Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.<br>
-    Het is me wel opgevallen dat er heel veel gebeurt met je data en dat het vaak niet goed uitgelegd wordt. Voortaan wil ik meer de tijd nemen om door te nemen wat er met mijn data gebeurt en zo min mogelijk toestemming geven.
-    <br><br>
-    **_27 November - Huiswerk_**
+  Het is me wel opgevallen dat er heel veel gebeurt met je data en dat het vaak niet goed uitgelegd wordt. Voortaan wil ik meer de tijd nemen om door te nemen wat er met mijn data gebeurt en zo min mogelijk toestemming geven.
+  <br><br>
+  </details>
+
+<details>
+<summary>27 nov sprint 1</summary>
+<br> 
+**_27 November - Huiswerk_**
     <br>
     <u>Zelfevaluatie</u>
     <br>
@@ -392,6 +409,11 @@ Schets: <br>
 <br>
 
 <br><br>
+
+</details>
+
+<details>
+<summary>24 nov sprint 1</summary>
 **_24 November - Huiswerk_**
 <br><br>
 
@@ -439,8 +461,10 @@ Gelezen:
 
 - https://www.nngroup.com/articles/principles-visual-design/
 - https://www.uxpin.com/studio/blog/guide-design-consistency-best-practices-ui-ux-designers/
-  <br><br>
-
+<br><br>
+</details>
+<details>
+<summary>23 nov sprint 1</summary>
 **_23 November - Huiswerk_** (MA W3)
 <br><br>
 
@@ -504,6 +528,10 @@ Met wat voor slechte gevolgen er allemaal komen van het internet/web, is mijn me
 
 <br><br>
 
+</details>
+
+<details>
+<summary>22 nov sprint 1</summary>
 **_22 November - Huiswerk_**
 <br><br>
 
@@ -537,6 +565,10 @@ Style guide
 
 <br> <br>
 
+</details>
+
+<details>
+<summary>20 nov sprint 1</summary>
 **_20 November - Huiswerk_** (VR W2)
 <br><br>
 Ik wil mijn Digital Garden laten gaan over Hyraxes en wil dat laten zien door feiten, illustraties en memes aan content te tonen.
@@ -636,6 +668,10 @@ Oefeningen 1-4:
 
 <br> <br>
 
+</details>
+
+<details>
+<summary>19 nov sprint 1</summary>
 **_19 November - Huiswerk_**
 <br>
 <br>
@@ -650,6 +686,10 @@ Belangrijkst: Ik heb nu een beter overzicht van mijn idee van de website. Het ma
 
 <br>
 
+</details>
+
+<details>
+<summary>16 nov sprint 1</summary>
 **_16 November - Huiswerk_**
 <br>
 <br>
@@ -720,6 +760,10 @@ Ik wil video's van anderen gebruiken en ik ga dat doen door te vermelden wie het
 Ik wil de website heel interacties maken. Zoals die dress up game. Of dat er meerdere klipdassen op de website staan en dat je erop kan klikken en dan komt er een soundeffect van hun geschreeuw etc.'
 <br><br>
 
+</details>
+
+<details>
+<summary>13 nov sprint 0</summary>
 **_13 November - Huiswerk_**
 <br>
 Ik heb praktische CSS gevolgd en dit is hoe mijn website er nu uitziet.
@@ -754,6 +798,10 @@ _Conclusie_
 CSS geleerd op verschillende manieren, ik vond het erg leuk om te doen en het viel me wel mee. Ik heb er vertrouwen in dat ik hiermee aan de slag kan.
 <br>
 
+</details>
+
+<details>
+<summary>11 nov sprint 0</summary>
 **_11 November - Huiswerk_**
 <br>
 Practica interactie MMD en interacties/animaties schetsen gevolgd. Ik vond het erg leuk om te leren over de theorie van MMD. Heb ik zelf nog niet eerder gehad omdat ik van de HU kom. Het schetsen vond ik ook heel leuk. Ik heb nu een nieuwe invalshoek geleerd hoe ik naar schetsen kan kijken, namelijk: schetsen = denken. Door dit nieuwe inzicht ga ik het vaker gebruiken. Daarnaast teken ik graag, dus het gaat me best makkelijk af. Ik vind het leuk om te zien dat de schetsen er al professioneel uitzien.
@@ -790,7 +838,10 @@ Ik heb gekozen om de interacties zo te maken dat je een overzicht hebt van alles
 <img width="245.9" height="346.8" alt="schets restaurant 1" src="https://github.com/user-attachments/assets/4545eaa2-ce26-421b-ba3d-49c76a9e85b5" />
 <img width="194.875" height="248.875" alt="schets restaurant 2" src="https://github.com/user-attachments/assets/3622f100-ff6c-474a-b666-290b4cc3b4b6" />
 <br>
+</details>
 
+<details>
+<summary>10 nov sprint 0</summary>
 **_10 November - Huiswerk_**
 <br>
 CSS diner geoefend t/m lvl 14 en in Codepen een beginopzet gemaakt (Headers, paragraphs, images, blockquote) volgens de voorbereiding van CSS. Alles van de kick-off ook afgemaakt.
@@ -802,6 +853,10 @@ CSS diner geoefend t/m lvl 14 en in Codepen een beginopzet gemaakt (Headers, par
 <img width="324" height="376" alt="Screenshot 2026-11-12 141221" src="https://github.com/user-attachments/assets/690cc89f-25be-48ba-89c5-ae1bbff639cb" />
 <br>
 
+</details>
+
+<details>
+<summary>9 nov sprint 0</summary>
 **_9 November - kick off_**
 <br>
 <br>
@@ -826,3 +881,5 @@ Domeinnaam gemaakt: Elize-WA-Paddenburg --> eerste idee was: ElizeP-Digital-Gard
 Ik kan mijn pagina aanpassen in VSCodium en via Github opslaan. (Ik moet dit nog verder uitzoeken, maar dit is op dit moment mijn aanname).
 <br>
 <img width="283.5" height="320" alt="Screenshot 2026-11-12 141130" src="https://github.com/user-attachments/assets/ece5ec06-d0ca-4715-82b9-5bbc7d6ec2b0" />
+
+</details>
