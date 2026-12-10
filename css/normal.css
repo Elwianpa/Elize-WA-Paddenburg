@@ -96,6 +96,16 @@ body {
   border-color: var(--border-color);
 }
 
+/**************************
+* MARK: Toegankelijkheid
+**************************/
+
+nav a[aria-current="page"] {
+  font-weight: bold;
+  color: #228b22;
+  text-decoration: underline;
+}
+
 /*Iets wel fuctioneel houden maar verstoppen, met narrator hoor je het wel*/
 .visually-hidden {
   clip: rect(0 0 0 0);
