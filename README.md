@@ -3,6 +3,18 @@
 <details>
 <summary>10 dec Sprint 2</summary>
 
+### Wat heb ik vandaag gedaan?
+
+- Aria labels toegevoegd aan linkjes naar articles. Uit de aantekeningen van de les van gister kon ik kiezen tussen een arialabel of "read the article" specifieker maken. Ik heb gekozen voor de eerste omdat het anders heel krap wordt op de informatie kaartjes. Ik begrijp wel dat het praktische en duidelijkheid heel belangrijk is voor een website.
+
+```html
+<a
+  href="https://www.labrujulaverde.com/en/2026/11/the-africa-stone-the-fossilized-urine-used-to-make-perfumeand-by-scientists-to-understand-the-climate-of-50000-years-ago/"
+  aria-label="Read the article about the Africa Stone and its use in perfume and climate research"
+  >Link to article</a
+>
+```
+
 - Lang="en" toegepast bij alle elementen die engels zijn / engels moeten worden uitgesproken
 - Algemene selectiekleur vastgesteld
 - Vereist toegevoegd in form
