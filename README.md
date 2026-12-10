@@ -1,3 +1,221 @@
+# Learning Log van Elize
+
+<details>
+<summary>10 dec Sprint 2</summary>
+
+- Lang="en" toegepast bij alle elementen die engels zijn / engels moeten worden uitgesproken
+- Algemene selectiekleur vastgesteld
+- Vereist toegevoegd in form
+- Form:valid button toegevoegd, dat het duidelijk is wanneer de gebruiker de juiste informatie ingevuld heeft
+- Formfields een logische lengte gegeven
+- Skiplink gemaakt en gestyled, komt alleen tevoorschijn bij focus.
+
+```css
+body > a:nth-of-type(1) {
+  padding: 0.5em;
+  background-color: black;
+  color: white;
+  position: absolute;
+  top: 0;
+  left: -9999999em;
+
+  &:focus {
+    left: 0;
+  }
+}
+```
+
+</details>
+
+<details>
+<summary>09 dec Sprint 2 Lesdag 5</summary>
+
+### Wat heb ik vandaag gedaan?
+
+### Aantekeningen gemaakt in de les over toegankelijkheids tricks:
+
+#### Header gemaakt zoals uit mijn figma design: <br>
+
+  <img src="../Elize-WA-Paddenburg/readme-images/Light mode opzet.png" alt="Light mode opzet" width="300">
+  <img src="../Elize-WA-Paddenburg/readme-images/Dark mode opzet.png" alt="Dark mode opzet" width="300">
+  <br><br>
+  Ik had inspiratie gekregen van Sanne's website waarin hij ook emoji's gebruikte voor de radio buttons van tekst grootte.
+  Ik heb het gebruikt voor mijn light/dark modes.
+
+```css
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--header-color);
+  padding: 15px 30px;
+}
+
+header h2 {
+  color: var(--header-text);
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+nav a {
+  color: var(--header-text);
+  text-decoration: none;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: var(--header-hover);
+}
+
+label {
+  display: flex;
+  align-items: center;
+  font-family: "Geist";
+  cursor: pointer;
+  font-size: 24px;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+/* Highlight selected emoji */
+label:has(input:checked) {
+  background: var(--radiobutton);
+}
+
+label:hover {
+  background: var(--header-hover);
+}
+```
+
+#### Aria label's gebruiken voor knoppen waarvan de tekst er niet staat. Zo kunnen mensen het ook met de narrator begrijpen. (die staan bij de radio buttons).
+
+```html
+<label>
+  <input
+    type="radio"
+    class="visually-hidden"
+    name="theme"
+    value="auto-theme"
+    checked
+    aria-label="light theme auto"
+  />
+  🌗
+</label>
+```
+
+#### Visually hidden van A11Y "hidden content" gebruikt voor mijn radio buttons.
+
+```css
+/*Iets wel fuctioneel houden maar verstoppen, met narrator hoor je het wel*/
+.visually-hidden {
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+```
+
+#### De "bubbels" linkjes zijn weg uit feedback van Sanne. De hele website moest over hetzelfde onderwerp gaan dus vandaar dat het nu alleen over de Hyrax gaat.
+
+#### Afgelopen weekend aan cards gewerkt volgens het grids practicum:
+
+```html
+<section id="informatiekaarten">
+  <ul>
+    <li>
+      <!--src="https://primary.jwwb.nl/public/t/h/f/temp-bhhhipszvctdprtrkfvq/bk4a4906-high.jpg"-->
+      <img
+        src="images/Hyrax-side.svg"
+        alt="Picture of a hyrax seen from the side."
+      />
+      <h2>The Hyrax</h2>
+      <p>
+        When you see a hyrax you may think it is related to ginea pigs or
+        marmots, however it is actually closer related to elephants and
+        manatees.
+      </p>
+      <a
+        href="https://www.labrujulaverde.com/en/2026/11/the-africa-stone-the-fossilized-urine-used-to-make-perfumeand-by-scientists-to-understand-the-climate-of-50000-years-ago/"
+        >Link to article</a
+      >
+    </li>
+    <li>
+      <!--src="https://www.campusreview.com.au/wp-content/uploads/2015/11/rodentpee.jpg"-->
+      <img
+        src="images/Hyraceum.svg"
+        alt="Picture of a massive pile of fossilised hyrax urine."
+      />
+      <h2>Hyraceum</h2>
+      <p>
+        The hyrax is a creature of habit. Generations of hyrax families will
+        urinate in the exact same spot. One spot was found to have been used for
+        55.000 years!
+      </p>
+      <a
+        href="https://www.theguardian.com/science/2013/feb/16/rock-hyrax-toilet-habits-climate-scientists"
+        >Link to article</a
+      >
+    </li>
+    <li>
+      <!--src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fa-z-animals.com%2Fmedia%2F2023%2F03%2Fshutterstock_61229197-1024x682.jpg&f=1&nofb=1&ipt=58e0342cc5477e4f27a80d31b31f13963f6aefc9d9280741ae34133bece7c027&ipo=images"-->
+      <img src="images/Hyrax-yelling.svg" alt="Picture of a screaming hyrax." />
+      <h2>A noisy animal</h2>
+      <p>
+        Recently the hyrax has become well known for the many different sounds
+        they can make, including squiking and screaming.
+      </p>
+      <a
+        href="https://www.nationalgeographic.com/animals/article/why-these-furry-male-mammals-sing-with-human-like-rhythm"
+        >Link to article</a
+      >
+    </li>
+  </ul>
+</section>
+```
+
+- Home, Learning log, contact naar header verplaatst zodat alles netjes bij elkaar staat en te vinden is.
+- Styling kleur light en dark mode volgens figma design (nog niet allees, maar een groot deel!).
+- Readme aangepast op basis van Mat's zijn voorbeeld (aangeraden in de les). https://gitbook-ng.github.io/syntax/markdown.html#headings Hier ook een handig guide book gevonden om naar te refereren.
+
+```css
+html {
+  --header-color: light-dark(#f75211, #200137);
+  --header-text: light-dark(#200137, #f75211);
+  --header-hover: light-dark(#ffff, deeppink);
+  --radiobutton: light-dark(yellow, #663399);
+  --link-color: light-dark(deeppink, deeppink);
+  --card-color: light-dark(#ffff, #200137);
+  --card-stroke: light-dark(#f75211, #f75211);
+}
+```
+
+### Geleerd over mijn eigen werkstijl:
+
+- Gevoelig voor druk en stress --> hoofd kan blokkeren
+- In een ander rustig lokaal werken voor concentratie
+- 1 ding kiezen om op te focussen en de rest even laten voor wat het is: in mijn geval kan ik het beste de website zelf eerst rond krijgen en daarna verbeteringen maken door de practica te bekijken.
+- Het is fijn om te weten dat ik niet de enige ben die moeite heeft met de druk.
+- Aan het begin vond ik het leuk om te programmeren, maar door de druk ben ik het plezier een beetje verloren. Toen ik besloot vandaag om op 1 ding te focussen, begon ik het weer leuk te vinden en was ik trots op mezelf voor het maken van een header.
+- Lijst maken: prioriteit, huiswerk en "leuk om te hebben".
+- Aantekeningen allemaal fysiek bijhouden zodat het kan tellen als checklist voor de website.
+- Fysiek opschrijven wat ik allemaal gedaan heb zodat het makkelijker bij te houden is in het logboek.
+- Piekeren helpt niet. Het is of aan school werken of er niet aan denken. Uiteraard plan ik wel altijd uren in om eraan te werken, daarom hoef ik er niet aan te denken.
+
+### Check-out
+
+#### _Bedenkt wat je nog gaat doen voor vrijdag_
+
+> Er is veel te doen. Ik begin met mijn aantekeningen doornemen van de les en de toegankelijkheidstricks toe te voegen en mijn website helemaal te stylen volgens mijn figma design. Daarna is mijn plan om de practica langs te gaan wat ik allemaal nog mis. Ik loop achter doordat mijn hoofd geblokkeerd was door de druk. Hierboven kan je zien op welke manieren ik dat kan oplossen en die ben ik allemaal ook actief aan het toepassen.
+
+</details>
+
 **_02 December - Huiswerk_**
 <br>
 <u>Check out</u>
