@@ -36,6 +36,7 @@ html {
   --link-color: light-dark(deeppink, deeppink);
   --card-color: light-dark(#ffff, #200137);
   --card-stroke: light-dark(#f75211, #f75211);
+  --current-page: light-dark(yellow, #228b22);
 }
 
 html:has([value="light-theme"]:checked) {
@@ -96,13 +97,19 @@ body {
   border-color: var(--border-color);
 }
 
+/*Tekst selectie*/
+::selection {
+  background: #228b22;
+  color: white;
+}
+
 /**************************
 * MARK: Toegankelijkheid
 **************************/
 
 nav a[aria-current="page"] {
   font-weight: bold;
-  color: #228b22;
+  color: var(--current-page);
   text-decoration: underline;
 }
 

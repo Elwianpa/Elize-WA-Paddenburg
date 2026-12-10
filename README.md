@@ -15,7 +15,44 @@
 >
 ```
 
-- Lang="en" toegepast bij alle elementen die engels zijn / engels moeten worden uitgesproken
+- Huidige pagina duidelijk gemaakt door het een andere kleur te geven en voor narrator duidelijk gemaakt welke pagina het op staat.
+
+```css
+nav a[aria-current="page"] {
+  font-weight: bold;
+  color: var(--current-page);
+  text-decoration: underline;
+}
+```
+
+```html
+<nav aria-label="Main navigation">
+  <a href="index.html" aria-current="page">Home</a>
+  <a href="contact.html">Contact</a>
+  <a href="https://github.com/Elwianpa/Elize-WA-Paddenburg"> Learning Log </a>
+</nav>
+```
+
+- Voor de zekerheid alle checkboxes onaangevingt gemaakt omdat mensen bewust moeten kiezen hun informatie te delen. Anders is het een dark pattern.
+- Alle elementen die niet de taal zijn waarop de website staan moeten aangegeven worden als een andere taal. Dit kan door bijvoorbeeld het volgende te doen:
+
+```html
+<h1 lang="en">Howdy</h1>
+en bij een paragraph: <span lang="en">Word</span> in een paragraph.
+```
+
+Maar omdat omdat mijn website al in het Engels is en ik geen woorden in een andere taal gebruik, is het niet nodig.
+
+- Tekst selectiekleur toegevoegd
+
+```css
+/*Tekst selectie*/
+::selection {
+  background: #228b22;
+  color: white;
+}
+```
+
 - Algemene selectiekleur vastgesteld
 - Vereist toegevoegd in form
 - Form:valid button toegevoegd, dat het duidelijk is wanneer de gebruiker de juiste informatie ingevuld heeft
@@ -260,10 +297,8 @@ html {
   <br>Hoe wij het zouden verbeteren. (meest rechter schets is van mij)
     </details>
 
-      <details>
-
-    <summary>01 dec Sprint 2</summary>
-  <br>
+<details> 
+<summary>01 dec Sprint 2</summary>
   **_1 December - Huiswerk_**
   <br><br>
 
