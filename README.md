@@ -1,6 +1,55 @@
 # Learning Log van Elize
 
 <details>
+<summary>11 dec Sprint 2 Lesdag 6 Retrospect, zelfevaluatie en voortgang </summary>
+
+### Zelfevaluatie Sprint 2
+
+<img src="../Elize-WA-Paddenburg/readme-images/Zelfevaluatie Sprint 2 _1.jpg" alt="Dark mode opzet" width="300">
+<br>
+Best wel wat dingen zijn gelukt volgens de voorwaarden en competenties. Hier zijn de dingen waar ik nog aan moet werken:
+
+- Practica terugwerken (ook aantekeningen in notitieboek).
+- Toegankelijkheidstest en verbeterlijstje.
+- Website meer responsive maken voor verschillende schermresoluties.
+- Website afmaken aan de hand van mijn figma design.
+
+### Retrospect Tekening Sprint 2
+
+<img src="../Elize-WA-Paddenburg/readme-images/Sprint 2 Retrospect tekening V2_1.jpg" alt="Dark mode opzet" width="500">
+<br>
+Mijn hoofd was geblokkeerd geraakt doordat ik na voortgang 1 de druk enorm voelde. Ik had voor mijn idee alles gedaan wat ik kon met de kennis die ik had en mijn hoofd deed het niet meer. Daar ben ik uitgekomen door om hulp te vragen en stapje voor stapje te werken. Daar gaat de tekening over.
+<br>
+
+#### Retrospect warming up
+
+Dit zijn de opdrachten die ik had gedaan voorafgaand de tekening volgens het werkblad.
+<br>
+<img src="../Elize-WA-Paddenburg/readme-images/Retrospect Sprint 2 opdr 1-3_1.jpg" alt="Dark mode opzet" width="300">
+<br>
+<img src="../Elize-WA-Paddenburg/readme-images/Retrospect Sprint 2 opdr 4_1.jpg" alt="Dark mode opzet" width="300">
+<br>
+
+### Voortgangsgesprek
+
+- Aantekeningen
+
+### Check-out
+
+#### Volgens zelfevaluatie:
+
+- Practica terugwerken (ook aantekeningen in notitieboek).
+- Toegankelijkheidstest en verbeterlijstje.
+- Website meer responsive maken voor verschillende schermresoluties.
+- Website afmaken aan de hand van mijn figma design.
+
+#### Volgens voortgangsgesprek:
+
+- Aantekeningen
+
+</details>
+
+<details>
 <summary>10 dec Sprint 2</summary>
 
 ### Wat heb ik vandaag gedaan?
