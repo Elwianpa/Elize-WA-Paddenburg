@@ -30,9 +30,19 @@ Dit zijn de opdrachten die ik had gedaan voorafgaand de tekening volgens het wer
 <img src="../Elize-WA-Paddenburg/readme-images/Retrospect Sprint 2 opdr 4_1.jpg" alt="Dark mode opzet" width="300">
 <br>
 
-### Voortgangsgesprek
+### Voortgangsgesprek - Diederik
 
-- Aantekeningen
+- Light-Dark mode tabben werkt niet zonder screenreader, maar wel met
+- "White space" aan linker kant --> Wil je daar wat anders neerzetten? Idee om "plasmuur/tijdlijn van hyraxes te doen" Visueel is een leuke ervaring dan die informatieve kaartjes.
+- Het begint cartoonachtig en die zijn heel formatief, dat past niet zo bij elkaar.
+- Hyrax zit nu verstopt achter speech bubble, klopt dat? Wel grappig om een hyrax te verstoppen in iets, zoals een grot.
+- De onderstreepte home geeft verwarring met linkjes. Met add-ons kan je testen vanuit verschillende kleurenblindheden.
+- Zorg voor goede kleurcontrast.
+- Titel en tekst in speech bubble komt niet overeen.
+- "Elize" is Nederlands, dat kan je aanpassen voor de screenreader.
+- Vraag Sanne of de studentassistenten om je code te controleren van de week.
+- Wat is je doelgroep? Als je het te cartoony maakt is het misschien een leuke feitjes website voor kinderen en anders voor de Nederlandse Klipdasvereniging.
+- Idee: Light = volwassen versie, serieuze website. Dark = funny uitstraling.
 
 ### Check-out
 
@@ -49,7 +59,16 @@ Feedback
 
 #### Volgens voortgangsgesprek:
 
-- Aantekeningen
+- Light-Dark mode tabben werkt niet zonder screenreader, maar wel met
+- "White space" aan linker kant --> Wil je daar wat anders neerzetten? Idee om "plasmuur/tijdlijn van hyraxes te doen" Visueel is een leuke ervaring dan die informatieve kaartjes.
+- Het begint cartoonachtig en die zijn heel formatief, dat past niet zo bij elkaar.
+- Hyrax zit nu verstopt achter speech bubble, klopt dat? Wel grappig om een hyrax te verstoppen in iets, zoals een grot.
+- De onderstreepte home geeft verwarring met linkjes. Met add-ons kan je testen vanuit verschillende kleurenblindheden.
+- Zorg voor goede kleurcontrast.
+- Titel en tekst in speech bubble komt niet overeen.
+- "Elize" is Nederlands, dat kan je aanpassen voor de screenreader.
+- Vraag Sanne of de studentassistenten om je code te controleren van de week.
+- Wat is je doelgroep? Als je het te cartoony maakt is het misschien een leuke feitjes website voor kinderen en anders voor de Nederlandse Klipdasvereniging.
 
 </details>
 
