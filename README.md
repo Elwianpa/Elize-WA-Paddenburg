@@ -36,6 +36,10 @@ Dit zijn de opdrachten die ik had gedaan voorafgaand de tekening volgens het wer
 
 ### Check-out
 
+Feedback
+
+- Lucius: dark mode hele goede kleuren! Die stippenachtergrond past goed bij de comic sans lettertype.
+
 #### Volgens zelfevaluatie:
 
 - Practica terugwerken (ook aantekeningen in notitieboek).
