@@ -251,74 +251,12 @@ h1:nth-of-type(1)::after {
 #informatiekaarten {
   ul {
     display: grid;
-    width: 16em; /*aangeraden breedte voor mobile-first*/
-    grid-template-columns: 1fr; /*bij mobiel is 1 kolom de breedte van de informatiekaart*/
+    grid-template-columns: repeat(auto-fit, minmax(12em, 1fr));
+    /*grid-template-columns: repeat(2, 1fr); /*afkorting voor (1fr 1fr)*/
     gap: 1em;
-    grid-column-start: 1;
-    grid-column-end: 2;
-    list-style-type: none; /*haalt bulletpoints weg*/
-    padding-left: 5%; /*ruimte links van tekst, 5% van 16em ong 13px*/
-
-    /*media query*/
-    @media (width > 56em) {
-      /*normaal 28, is nu 56 voor testen op beeldscherm. var werkt niet in @media*/
-      grid-template-columns: 1fr 1fr; /*als het scherm breder is dan 28em kunnen twee kolommen naast elkaar*/
-    }
+    grid-auto-flow: dense; /*opvullen van gate*/
   }
 
-  li {
-    background: var(--card-color);
-    border: 0.5em solid var(--card-stroke);
-    display: grid;
-    column-gap: 1em;
-    grid-template-columns: 1fr; /*8em vaste ruimte, rest beschikbare ruimte in delen*/
-    grid-template-rows: auto auto auto;
-    padding: var(--whitespace-s);
-
-    img {
-      /*afbeeldingen komen altijd linksboven in het grid*/
-      grid-row-start: 1;
-      grid-row-end: 2;
-      grid-column-start: 1;
-    }
-
-    /*media query*/
-    @media (width > 56em) {
-      /*normaal 28, is nu 56 voor testen op beeldscherm. var werkt niet in @media*/
-      grid-template-columns: auto auto; /*als het scherm breder is dan 28em kunnen twee kolommen naast elkaar*/
-      width: 32em;
-    }
-  }
-
-  li:nth-of-type(1) h2 {
-    grid-row-start: 2;
-    margin: var(--whitespace-xs);
-  }
-
-  h2 {
-    /*media query*/
-    @media (width > 56em) {
-      /*normaal 28, is nu 56 voor testen op beeldscherm. var werkt niet in @media*/
-      grid-row-start: 2;
-      grid-row-end: 3;
-      grid-column-start: 1;
-      justify-self: left;
-    }
-  }
-
-  a {
-    justify-self: end;
-    color: var(--link-color);
-    /*media query*/
-    @media (width > 56em) {
-      /*normaal 28, is nu 56 voor testen op beeldscherm. var werkt niet in @media*/
-      grid-row-start: 2;
-      grid-row-end: 3;
-      grid-column-start: 2;
-      justify-self: left;
-    }
-  }
-}
 
 /**************************
 * MARK: Section Form
