@@ -1,6 +1,16 @@
 # Learning Log van Elize
 
 <details>
+<summary>12 dec Sprint 2 Verbeteringen</summary>
+
+### Wat heb ik vandaag gedaan?
+
+- Mijn naam "Elize" is Nederlands. Gister tijdens het voortgangsgesprek/toegankelijkheidstest hoorde ik dat de Engelstalige narrator het niet goed uitsprak. Nu staat het gemarkeerd als Nederlands.
+-
+
+</details>
+
+<details>
 <summary>11 dec Sprint 2 Lesdag 6 Retrospect, zelfevaluatie en voortgang </summary>
 
 ### Zelfevaluatie Sprint 2
