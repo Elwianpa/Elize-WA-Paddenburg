@@ -7,8 +7,16 @@
 
 - Mijn naam "Elize" is Nederlands. Gister tijdens het voortgangsgesprek/toegankelijkheidstest hoorde ik dat de Engelstalige narrator het niet goed uitsprak. Nu staat het gemarkeerd als Nederlands.
 - Extra informatiekaart toegevoegd.
+- Alle aantekeningen doorgegaan en aangepast aan html/css of in to-do-list gestopt.
 - Beginnetje gemaakt aan Sources section.
 - Grid van de informatiekaartjes aangepast met behulp van het practicum: Practicum Grid 101 + Media queries 101.
+  <br>
+  <img src="../Elize-WA-Paddenburg/readme-images/Kaart horizontaal.png" alt="Kaart horizontaal" width="300"> <br>
+  <img src="../Elize-WA-Paddenburg/readme-images/Kaart verticaal.png" alt="Kaart verticaal" width="150"> <br>
+- Practicum Responsive grid + Grid-areas gedaan <br>
+  <img src="../Elize-WA-Paddenburg/readme-images/Practicum Responsive grid + Grid-areas  oef 1.png" alt="Responsive grid + Grid-areas  oef 1" width="300"> <br>
+  <img src="../Elize-WA-Paddenburg/readme-images/Practicum Responsive grid + Grid-areas  oef 2.png" alt="Responsive grid + Grid-areas  oef 2" width="300"> <br>
+  <img src="../Elize-WA-Paddenburg/readme-images/Practicum Responsive grid + Grid-areas  oef 3.png" alt="Responsive grid + Grid-areas  oef 2" width="300">
 
 </details>
 
@@ -17,7 +25,7 @@
 
 ### Zelfevaluatie Sprint 2
 
-<img src="../Elize-WA-Paddenburg/readme-images/Zelfevaluatie Sprint 2 _1.jpg" alt="Dark mode opzet" width="300">
+<img src="../Elize-WA-Paddenburg/readme-images/Zelfevaluatie Sprint 2 _1.jpg" alt="Zelfevaluatie sprint 2" width="300">
 <br>
 Best wel wat dingen zijn gelukt volgens de voorwaarden en competenties. Hier zijn de dingen waar ik nog aan moet werken:
 
@@ -28,7 +36,7 @@ Best wel wat dingen zijn gelukt volgens de voorwaarden en competenties. Hier zij
 
 ### Retrospect Tekening Sprint 2
 
-<img src="../Elize-WA-Paddenburg/readme-images/Sprint 2 Retrospect tekening V2_1.jpg" alt="Dark mode opzet" width="500">
+<img src="../Elize-WA-Paddenburg/readme-images/Sprint 2 Retrospect tekening V2_1.jpg" alt="Retrospect tekening sprint 2" width="500">
 <br>
 Mijn hoofd was geblokkeerd geraakt doordat ik na voortgang 1 de druk enorm voelde. Ik had voor mijn idee alles gedaan wat ik kon met de kennis die ik had en mijn hoofd deed het niet meer. Daar ben ik uitgekomen door om hulp te vragen en stapje voor stapje te werken. Daar gaat de tekening over.
 <br>
@@ -37,9 +45,9 @@ Mijn hoofd was geblokkeerd geraakt doordat ik na voortgang 1 de druk enorm voeld
 
 Dit zijn de opdrachten die ik had gedaan voorafgaand de tekening volgens het werkblad.
 <br>
-<img src="../Elize-WA-Paddenburg/readme-images/Retrospect Sprint 2 opdr 1-3_1.jpg" alt="Dark mode opzet" width="300">
+<img src="../Elize-WA-Paddenburg/readme-images/Retrospect Sprint 2 opdr 1-3_1.jpg" alt="retrospect s2 opdr 1-3" width="300">
 <br>
-<img src="../Elize-WA-Paddenburg/readme-images/Retrospect Sprint 2 opdr 4_1.jpg" alt="Dark mode opzet" width="300">
+<img src="../Elize-WA-Paddenburg/readme-images/Retrospect Sprint 2 opdr 4_1.jpg" alt="retrospect s2 opdr 4" width="300">
 <br>
 
 ### Voortgangsgesprek - Diederik
