@@ -6,7 +6,8 @@
 ### Wat heb ik vandaag gedaan?
 
 - Mijn naam "Elize" is Nederlands. Gister tijdens het voortgangsgesprek/toegankelijkheidstest hoorde ik dat de Engelstalige narrator het niet goed uitsprak. Nu staat het gemarkeerd als Nederlands.
--
+- Extra informatiekaart toegevoegd.
+- Beginnetje gemaakt aan Sources section.
 
 </details>
 
