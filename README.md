@@ -8,6 +8,7 @@
 - Mijn naam "Elize" is Nederlands. Gister tijdens het voortgangsgesprek/toegankelijkheidstest hoorde ik dat de Engelstalige narrator het niet goed uitsprak. Nu staat het gemarkeerd als Nederlands.
 - Extra informatiekaart toegevoegd.
 - Beginnetje gemaakt aan Sources section.
+- Grid van de informatiekaartjes aangepast met behulp van het practicum: Practicum Grid 101 + Media queries 101.
 
 </details>
 
