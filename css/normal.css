@@ -251,7 +251,7 @@ h1:nth-of-type(1)::after {
 #informatiekaarten {
   ul {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(12em, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(16em, 1fr)); /*aangeraden breedte voor mobile-first*/
     /*grid-template-columns: repeat(2, 1fr); /*afkorting voor (1fr 1fr)*/
     gap: 1em;
     grid-auto-flow: dense; /*opvullen van gate*/
