@@ -67,6 +67,10 @@ video {
   margin-bottom: var(--whitespace-xs);
 }
 
+a {
+  color: var(--link-color);
+}
+
 html {
   --whitespace-s: 1rem; /*alle whitespace sizes worden hiermee bepaald*/
   --whitespace-m: calc(var(--whitespace-s) * 2);
