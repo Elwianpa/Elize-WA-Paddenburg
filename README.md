@@ -40,27 +40,14 @@ Gekozen nummer Tame Impala - Let it Happen, omdat het de enige naam was die me b
 - Village People - YMCA (OFFICIAL Music Video 1978) <br>
   Afbeeldingen komen pas de volgende week van de sprint. Nu focussen we vooral op de nadruk leggen op de manier waarop er gezongen wordt, met behulp van typografie. <br>
 
-  <u>Opdracht 1</u>
+  <u>Schets</u>
   <img src="../Elize-WA-Paddenburg/readme-images/Songtekst opdracht 1.jpg" alt="Songtekst opdracht 1" width="500"> <br>
 
-<u>Opdracht 2</u>
-Gekozen nummer Tame Impala - Let it Happen, omdat het de enige naam was die me bekend voor kwam. En toen ik de video keek kon ik me er wel iets bij voorstellen.
-
-- Wat wil je bij de kijker bereiken met je vormgeving? <br>
-  Dat ze het grappig vinden. Een beetje zoals een strip/meme/cartoon.
-
-- Hoe voegt jouw opzet iets toe aan de tekst?
-  Door de foto van de hyrax op de wc, verandert de betekenis van de tekst. Van "When it happens, let it happen" naar "als je naar de wc moet, moet je gaan".
-
-- Wat is een volgende stap: welke schets vind je het meest geschikt om digitaal uit te werken?
-  De WC uitwerking omdat het het meest grappig is en mensen kunnen er meteen een betekenis in zien.
-
-- Hoe zou je dit kunnen aanpakken in code? (vraag hulp wanneer je het niet zeker weet)
-  Een foto en tekst eronder en erna.
-
-  <u>Opdracht 3</u>
+  <u>Uitwerking</u>
   <img src="../Elize-WA-Paddenburg/readme-images/Songtekst experiment 1.png" alt="Songtekst experiment 1" width="200"> <br>
   Dit is mijn eerste uitwerking zonder het typografie practicum gedaan. <br>
+
+  <u>Elementen om te proberen</u>
 
 #### Check-out
 
