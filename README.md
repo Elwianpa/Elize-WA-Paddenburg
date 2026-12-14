@@ -41,13 +41,22 @@ Gekozen nummer Tame Impala - Let it Happen, omdat het de enige naam was die me b
   Afbeeldingen komen pas de volgende week van de sprint. Nu focussen we vooral op de nadruk leggen op de manier waarop er gezongen wordt, met behulp van typografie. <br>
 
   <u>Schets</u>
-  <img src="../Elize-WA-Paddenburg/readme-images/Songtekst opdracht 1.jpg" alt="Songtekst opdracht 1" width="500"> <br>
+  <img src="../Elize-WA-Paddenburg/readme-images/Songtekst schets 2.jpg" alt="Songtekst schets 2" width="500"> <br>
 
   <u>Uitwerking</u>
-  <img src="../Elize-WA-Paddenburg/readme-images/Songtekst experiment 1.png" alt="Songtekst experiment 1" width="200"> <br>
-  Dit is mijn eerste uitwerking zonder het typografie practicum gedaan. <br>
+  <img src="../Elize-WA-Paddenburg/readme-images/YMCA HTML V1.png" alt="YMCA HTML V1" width="200"> <br>
+  <img src="../Elize-WA-Paddenburg/readme-images/YMCA HTML V1 Code.png" alt="YMCA HTML V1" width="200"> <br>
+  GECODEERD OP BASIS VAN SCHETS EN VOORBEELD UIT DE LES <br>
 
   <u>Elementen om te proberen</u>
+
+- font-family
+- font-style
+- font-size
+- measure
+- line-height
+- letter-spacing
+- word-spacing
 
 #### Check-out
 
