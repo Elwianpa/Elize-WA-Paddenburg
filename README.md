@@ -60,7 +60,13 @@ Gekozen nummer Tame Impala - Let it Happen, omdat het de enige naam was die me b
 
   <u>Opdracht 3</u>
   <img src="../Elize-WA-Paddenburg/readme-images/Songtekst experiment 1.png" alt="Songtekst experiment 1" width="200"> <br>
-  Dit is mijn eerste uitwerking zonder het typografie practicum gedaan.
+  Dit is mijn eerste uitwerking zonder het typografie practicum gedaan. <br>
+
+#### Check-out
+
+1. Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben) <br>
+2. Wat is jouw ideale regellengte (measure)? Leg uit waarom. <br>
+3. Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom? <br>
 
 </details>
 
