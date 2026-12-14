@@ -1,6 +1,19 @@
 # Learning Log van Elize
 
 <details>
+<summary>14 dec Sprint 3 Lesdag 1</summary>
+
+### Wat heb ik vandaag gedaan?
+
+#### Artikelen lezen
+
+#### Songtekst opdracht
+
+<img src="../Elize-WA-Paddenburg/readme-images/Songtekst opdracht 1.jpg" alt="Songtekst opdracht 1" width="500"> <br>
+
+</details>
+
+<details>
 <summary>12 dec Sprint 2 Verbeteringen</summary>
 
 ### Wat heb ik vandaag gedaan?
