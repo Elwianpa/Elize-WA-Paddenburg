@@ -1,6 +1,29 @@
 # Learning Log van Elize
 
 <details>
+<summary>16 dec Sprint 3 Lesdag 2 </summary>
+
+#### Hierarchie en Grid
+
+#### Check-out
+
+1. Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker.
+
+- Het geeft een goed overzicht aan het ontwerp en als je een grid hebt, is het ook nog makkelijker aan te passen waar alles staat.
+
+2. Noem drie manieren om chaos in je ontwerp te voorkomen.
+
+- Grid
+- Lettertype Scale
+- Kleurenpalet kiezen
+
+3. Hoeveel gekkigheid moet er in je werk zitten?
+
+- Genoeg om het interessant te maken.
+
+</details>
+
+<details>
 <summary>15 dec Sprint 3 Songtekst HTML/CSS Versie 1</summary>
 
 ### Songtekst YMCA Versie 1
