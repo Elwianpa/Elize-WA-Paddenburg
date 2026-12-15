@@ -32,9 +32,32 @@ Ik heb als uitgangspunt het voorbeeld gebruikt van de les van gister:<br>
 <details>
 <summary>14 dec Sprint 3 Lesdag 1</summary>
 
-### Wat heb ik vandaag gedaan?
+#### Artikelen lezen en check out
 
-#### Artikelen lezen
+1. Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben) <br>
+
+- Kerning:
+- Tracking:
+- Leading:
+- Flush-left:
+- Flush-right:
+- Centered:
+- Justified:
+- Indent:
+- Outdent:
+- Modular scale: Een vaste maat van lettergrootte, zodat het allemaal duidelijk is en niet chaotisch wordt.
+- Movable type:
+- Focus punt:
+- Vijf soorten contrast:
+- Spatial tension:
+
+2. Wat is jouw ideale regellengte (measure)? Leg uit waarom. <br>
+
+- Ik heb recentelijk een video gekeken over het ontwerpen van een portfolio website. Daar had hij in verteld dat je het beste de scale: 8, 16, 24 kan gebruiken. Dus multiples of 8. Dus dat probeer ik te gebruiken. https://youtu.be/Q2IupOJHrzM?si=Jo-FvrQ__S3s0g3C
+
+3. Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom? <br>
+
+- Grootte, omdat dat het meeste opvalt en daardoor is het meteen duidelijk wat belangrijker is en wat minder.
 
 #### Songtekst opdracht (eerste poging)
 
@@ -75,7 +98,6 @@ Gekozen nummer Tame Impala - Let it Happen, omdat het de enige naam was die me b
   <u>Uitwerking</u>
   <img src="../Elize-WA-Paddenburg/readme-images/YMCA HTML V1.png" alt="YMCA HTML V1" width="200"> <br>
   <img src="../Elize-WA-Paddenburg/readme-images/YMCA HTML V1 Code.png" alt="YMCA HTML V1" width="200"> <br>
-  GECODEERD OP BASIS VAN SCHETS EN VOORBEELD UIT DE LES <br>
 
   <u>Elementen om te proberen</u>
 
@@ -86,12 +108,6 @@ Gekozen nummer Tame Impala - Let it Happen, omdat het de enige naam was die me b
 - line-height
 - letter-spacing
 - word-spacing
-
-#### Check-out
-
-1. Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben) <br>
-2. Wat is jouw ideale regellengte (measure)? Leg uit waarom. <br>
-3. Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom? <br>
 
 </details>
 
