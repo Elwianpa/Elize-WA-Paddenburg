@@ -1,6 +1,35 @@
 # Learning Log van Elize
 
 <details>
+<summary>15 dec Sprint 3 Songtekst HTML/CSS Versie 1</summary>
+
+### Songtekst YMCA Versie 1
+
+#### Songtekst Lesvoorbeeld
+
+Ik heb als uitgangspunt het voorbeeld gebruikt van de les van gister:<br>
+
+<img src="../Elize-WA-Paddenburg/readme-images/Voorbeeld uit de les 1.png" alt="Voorbeeld uit de les 1" width="300"> <br>
+<img src="../Elize-WA-Paddenburg/readme-images/Voorbeeld uit de les 2.png" alt="Voorbeeld uit de les 2" width="300"> <br>
+
+#### YMCA Songtekst V1
+
+<img src="../Elize-WA-Paddenburg/readme-images/Songtekst YMCA V1 PT1.png" alt="Songtekst YMCA V1 PT1" width="300"> <br>
+<img src="../Elize-WA-Paddenburg/readme-images/Songtekst YMCA V1 PT2.png" alt="Songtekst YMCA V1 PT2" width="300"> <br>
+<img src="../Elize-WA-Paddenburg/readme-images/Songtekst YMCA V1 PT3.png" alt="Songtekst YMCA V1 PT3" width="300"> <br>
+
+#### Songtekst V1 HTML
+
+<img src="../Elize-WA-Paddenburg/readme-images/Songtekst YMCA V1 HTML PT1.png" alt="Songtekst YMCA V1 HTML PT1" width="300"> <br>
+<img src="../Elize-WA-Paddenburg/readme-images/Songtekst YMCA V1 HTML PT2.png" alt="Songtekst YMCA V1 HTML PT2" width="300"> <br>
+
+#### Songtekst V1 CSS
+
+<img src="../Elize-WA-Paddenburg/readme-images/Songtekst YMCA V1 CSS.png" alt="Songtekst YMCA V1 CSS.png" width="300"> <br>
+
+</details>
+
+<details>
 <summary>14 dec Sprint 3 Lesdag 1</summary>
 
 ### Wat heb ik vandaag gedaan?
