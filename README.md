@@ -36,20 +36,19 @@ Ik heb als uitgangspunt het voorbeeld gebruikt van de les van gister:<br>
 
 1. Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben) <br>
 
-- Kerning:
-- Tracking:
-- Leading:
-- Flush-left:
-- Flush-right:
-- Centered:
-- Justified:
-- Indent:
-- Outdent:
+- Kerning: De afstand tussen aparte letters.
+- Tracking: De afstand tussen alle letters.
+- Leading: De afstand tussen regels.
+- Flush-left: De tekst zoveel mogelijk links en rechts eindigt het ongelijk.
+- Flush-right: De tekst zoveel mogelijk rechts en links eindigt het ongelijk.
+- Centered: Tekst staat in het midden en het is rechts en linkt ongelijk.
+- Justified: Tekst rechts en links gelijk.
+- Indent: Ruimte aan de linkerkant voor de tekst om meer structuur aan de tekst te geven.
+- Outdent: Ruimte aan de rechterkant van de tekst.
 - Modular scale: Een vaste maat van lettergrootte, zodat het allemaal duidelijk is en niet chaotisch wordt.
-- Movable type:
-- Focus punt:
-- Vijf soorten contrast:
-- Spatial tension:
+- Focus punt: Belangrijkste element waar de gebruiker naar moet kijken (benadrukken met kleur/grootte/dikte etc.).
+- Vijf soorten contrast: Grootte, gewicht, kleur, stijl (schuin), spatiering.
+- Spatial tension: Ruimtelijke spanning in typografie is gewoon spelen met ruimte: je zet tekst soms lekker krap op elkaar en laat er daarnaast weer veel leegte omheen, zodat het ontwerp meteen leeft en opvalt.
 
 2. Wat is jouw ideale regellengte (measure)? Leg uit waarom. <br>
 
@@ -92,10 +91,10 @@ Gekozen nummer Tame Impala - Let it Happen, omdat het de enige naam was die me b
 - Village People - YMCA (OFFICIAL Music Video 1978) <br>
   Afbeeldingen komen pas de volgende week van de sprint. Nu focussen we vooral op de nadruk leggen op de manier waarop er gezongen wordt, met behulp van typografie. <br>
 
-  <u>Schets</u>
+  <u>Schets</u> <br>
   <img src="../Elize-WA-Paddenburg/readme-images/Songtekst schets 2.jpg" alt="Songtekst schets 2" width="500"> <br>
 
-  <u>Uitwerking</u>
+  <u>Uitwerking</u> <br>
   <img src="../Elize-WA-Paddenburg/readme-images/YMCA HTML V1.png" alt="YMCA HTML V1" width="200"> <br>
   <img src="../Elize-WA-Paddenburg/readme-images/YMCA HTML V1 Code.png" alt="YMCA HTML V1" width="200"> <br>
 
