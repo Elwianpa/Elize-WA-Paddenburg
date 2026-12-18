@@ -7,6 +7,30 @@
 
 <img src="../Elize-WA-Paddenburg/readme-images/Seizoensgroetjes.png" alt="Voorbeeld uit de les 2" width="300"> <br>
 
+```css
+main {
+  /*max-width: 30em;*/
+  margin: auto;
+  display: grid;
+  gap: 1em;
+}
+```
+
+Max-width weggehaald en nu is er eindelijk geen white space meer aan de linkerkant van mijn informatiekaarten!
+Dit was een tip van de studentassistent.
+
+<img src="../Elize-WA-Paddenburg/readme-images/Hyrax afbeelding te groot.png" alt="Hyrax afbeelding is te groot" width="300"> <br>
+
+Ik heb door te "inspecteren" ontdekt dat doordat mijn hyrax afbeelding te groot is, ik niet meer op de knoppen in de header kon drukken.
+
+```css
+.hyrax-image {
+  --fluid-200-600: clamp(200px, 36.3636px + 45.4545vw, 600px);
+}
+```
+
+Ik heb de hyrax image grootte responsive gemaakt door utopia.fyi te gebruiken en daarmee een clamp code te genereren. Ik had gekozen voor min: 200px en max: 600px.
+
 </details>
 
 <details>
