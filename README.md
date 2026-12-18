@@ -31,6 +31,20 @@ Ik heb door te "inspecteren" ontdekt dat doordat mijn hyrax afbeelding te groot 
 
 Ik heb de hyrax image grootte responsive gemaakt door utopia.fyi te gebruiken en daarmee een clamp code te genereren. Ik had gekozen voor min: 200px en max: 600px.
 
+#### Check-out
+
+1. Welke variabelen van Seraphs gebruik je in de opmaak van je songtekst?
+
+- Nu nog niets, ik zal eerst het practicum van variabele fonts afmaken.
+
+2. Wat voegt iedere variabele toe aan je ontwerp (denk aan leesbaarheid, hiërarchie of de uitstraling die je wil bereiken)?
+
+- De nadruk kunnen leggen op bepaalde woorden.
+
+3. Hoe zou je animatie kunnen toepassen om het ritme of de accenten in de weergave van je songtekst nog beter visueel te maken?
+
+- Daarvoor ga ik eerst het practicum CSS animaties doen.
+
 </details>
 
 <details>
