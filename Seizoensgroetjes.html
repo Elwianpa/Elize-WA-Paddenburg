@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <title>Seizoensgroetjes</title>
+    <style>
+      svg {
+        display: block;
+        height: 90vh;
+        margin: auto;
+
+        fill: white;
+        stroke: crimson;
+        stroke-width: 3;
+      }
+    </style>
+  </head>
+  <body>
+    <svg viewBox="0 0 300 400">
+      <defs>
+        <pattern
+          id="strepen"
+          width="8"
+          height="8"
+          patternUnits="userSpaceOnUse"
+          patternTransform="rotate(45)"
+        >
+          <line x1="4" y1="0" x2="4" y2="8" stroke-width="2" />
+        </pattern>
+
+        <pattern
+          id="stippen"
+          width="10"
+          height="10"
+          patternUnits="userSpaceOnUse"
+          fill="crimson"
+          stroke="none"
+        >
+          <circle cx="2.5" cy="2.5" r="1.5" />
+          <circle cx="7.5" cy="7.5" r="1.5" />
+        </pattern>
+      </defs>
+
+      <!-- Zon -->
+      <circle cx="215" cy="80" r="45" fill="url(#stippen)" />
+
+      <!-- Lampjes -->
+      <line x1="60" y1="2" x2="60" y2="70" />
+      <circle cx="60" cy="80" r="10" />
+      <line x1="110" y1="2" x2="110" y2="30" />
+      <circle cx="110" cy="40" r="10" />
+
+      <!-- Bergen -->
+      <polygon fill="url(#strepen)" points="111,398 230,160 310,320 310,398" />
+      <polygon points="-10,410 -10,260 100,150 310,360 310,410" />
+
+      <!-- Boom -->
+      <path
+        fill="none"
+        d="M100 200 V350
+    M90 210 L100 200 L110 210
+    M80 235 L100 215 L120 235
+    M70 260 L100 230 L130 260
+    M60 285 L100 245 L140 285
+    M50 310 L100 260 L150 310
+    M40 335 L100 275 L160 335"
+      />
+
+      <!-- Tekst -->
+      <text
+        x="150"
+        y="380"
+        text-anchor="middle"
+        font-family="Georgia, serif"
+        font-size="28"
+        fill="crimson"
+        stroke="none"
+      >
+        Fijne feestdagen
+      </text>
+
+      <!-- Cadeau -->
+      <rect x="205" y="310" width="50" height="40" />
+      <line x1="230" y1="310" x2="230" y2="350" />
+      <path
+        d="M230 310 
+    C190 300 210 270 230 310
+    C250 270 270 300 230 310"
+      />
+
+      <!-- Kader -->
+      /*moet altijd onderaan staan!*/
+      <rect x="1.5" y="1.5" width="297" height="397" rx="12" fill="none" />
+    </svg>
+  </body>
+</html>
