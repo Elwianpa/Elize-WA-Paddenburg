@@ -1,6 +1,15 @@
 # Learning Log van Elize
 
 <details>
+<summary>19 dec Sprint 3 Lesdag 3 </summary>
+
+#### Workshop seizoensgroetjes
+
+<img src="../Elize-WA-Paddenburg/readme-images/Seizoensgroetjes.png" alt="Voorbeeld uit de les 2" width="300"> <br>
+
+</details>
+
+<details>
 <summary>16 dec Sprint 3 Lesdag 2 </summary>
 
 #### Hierarchie en Grid
