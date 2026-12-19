@@ -328,42 +328,53 @@ h1:nth-of-type(1)::after {
 /**************************
 * MARK: Section Form
 **************************/
+
 form {
   max-width: 30em;
 }
 
+/* Field labels */
 label {
   display: grid;
   gap: 0.25em;
   margin-block-end: 1em;
+  color: white;
 }
 
 label:has(input[type="checkbox"]) {
   display: flex;
 }
 
+/* Text fields */
 textarea {
   field-sizing: content;
   min-height: 10lh;
   padding: 1em;
   caret-color: deeppink;
+  resize: vertical;
 }
 
 input,
 textarea {
   font: inherit;
-  border: 1px solid deeppink;
+  border: 1px solid #663399;
+  border-radius: 0.5em;
+  padding: 0.6em;
 }
 
+/* Gradient fieldsets */
 fieldset {
+  border: 20px solid #663399;
   border-radius: 2em;
   padding: 1em;
-  background: var(--bubble);
+  background: linear-gradient(to bottom, #fd9268, #c71585);
   margin-block-end: 1em;
+  color: white;
 }
 
 legend {
-  background: inherit;
+  background: #663399;
+  color: white;
   width: 100%;
   margin: 0 -1em;
   padding: 0.5em 1em 0;
@@ -371,6 +382,22 @@ legend {
   font-weight: bold;
 }
 
+/* Submit button */
+button {
+  background: #6409a7;
+  color: white;
+  border: 2px solid #663399;
+  border-radius: 50px;
+  padding: 0.75em 2em;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  justify-content: flex-start;
+  margin-left: 0;
+}
+
+/* Hover effects */
 input:hover,
 textarea:hover,
 button:hover {
@@ -378,6 +405,7 @@ button:hover {
   outline-offset: 0.2em;
 }
 
+/* Valid input fields */
 input:valid,
 textarea:valid {
   border: 1px solid var(--highlight-valid);
