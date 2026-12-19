@@ -1,7 +1,149 @@
 # Learning Log van Elize
 
 <details>
-<summary>19 dec Sprint 3 Lesdag 3 </summary>
+<summary>19 dec Sprint 3 Variabele fonts, CSS animaties</summary>
+
+#### Practicum variabele fonts
+
+<strong>Oefening 1 Variabele fonts</strong><br>
+<img src="../Elize-WA-Paddenburg/readme-images/Variabele fonts oefening 1.png" alt="Variabele fonts oefening 1" width="300"> <br>
+<strong>Oefening 2 Variabele fonts</strong><br>
+<img src="../Elize-WA-Paddenburg/readme-images/Variabele fonts oefening 2.png" alt="Variabele fonts oefening 2" width="300"> <br>
+<strong>Oefening 3 Variabele fonts</strong><br>
+<img src="../Elize-WA-Paddenburg/readme-images/Variabele fonts oefening 3.png" alt="Variabele fonts oefening 3" width="300"> <br>
+
+#### Belangrijk info uit "variabele fonts"
+
+```css
+h1 {
+  span {
+    font-family: "Nabla Variable", sans-serif;
+    font-variation-settings:
+      "EDPT" 0,
+      "EHLT" 0;
+    transition-duration: 1s;
+
+    &:nth-of-type(1) {
+      transition-delay: 0s;
+    }
+    &:nth-of-type(2) {
+      transition-delay: 0.5s;
+    }
+    &:nth-of-type(3) {
+      transition-delay: 1s;
+    }
+  }
+}
+
+h1:hover {
+  span {
+    font-variation-settings:
+      "EDPT" 200,
+      "EHLT" 25;
+  }
+}
+```
+
+Om een transition-delay te maken die zich automatisch aanpast aan het aantal letters, kun je sibling-index() gebruiken. De sibling-index() van een element geeft aan het hoeveelste kind van de parent het element is. Voor de eerste <span> is de sibling-index() 1, voor de tweede <span> 2, enzovoort.
+
+Met calc() - van calculate - kun je voor de transition-delay een berekening maken waarin je de sibling-index() vermenigvuldigt met een korte tijd:
+
+transition-delay:calc( sibling-index() \* .5s );
+
+```css
+h1 {
+  span {
+    font-family: "Nabla Variable", sans-serif;
+    font-variation-settings:
+      "EDPT" 0,
+      "EHLT" 0;
+    transition-duration: 1s;
+    transition-delay: calc(sibling-index() * 0.5s);
+  }
+}
+
+h1:hover {
+  span {
+    font-variation-settings:
+      "EDPT" 200,
+      "EHLT" 25;
+  }
+}
+```
+
+#### Practicum CSS Animaties
+
+Simpele animatie
+
+```css
+@keyframes --gnome-animation {
+  0% {
+    rotate: 0turn;
+  }
+  100% {
+    rotate: 1turn;
+  }
+}
+
+img {
+  animation-name: --gnome-animation;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+}
+```
+
+Hou rekening met "reduced" motion
+
+```css
+@keyframes --wolf-animation {
+  0% {
+    translate: -3em 3em;
+  }
+  25% {
+    translate: -3em -3em;
+  }
+  50% {
+    translate: 3em -3em;
+  }
+  75% {
+    translate: 3em 3em;
+  }
+  100% {
+    translate: -3em 3em;
+  }
+}
+
+img {
+  @media (prefers-reduced-motion: no-preference) {
+    animation-name: --wolf-animation;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+  }
+}
+```
+
+Belangrijke functies: (uit practicum CSS animaties)
+
+- animation-timing-function - om het tempo en de versnelling van de animatie te bepalen;
+- animation-direction - om een animatie achteruit of heen en weer af te spelen;
+- animation-delay - om een animatie later te laten starten;
+- animation-play-state - om een animatie (tijdelijk) te pauzeren en weer te hervatten;
+- animation-fill-mode - best complex. Standaard springt een element terug naar de oorspronkelijke status als een animatie klaar is. Met animation-fill-mode kun je het element op het laatste keyframe laten staan als de animatie klaar is, of het element alvast op het eerste keyframe laten staan voordat de animatie start.
+- https://matthewlein.com/tools/ceaser
+  <br>
+
+<strong>CSS animaties oefening 1</strong><br>
+<img src="../Elize-WA-Paddenburg/readme-images/CSS animaties oefening 1.png" alt="CSS animaties oefening 1" width="300"> <br>
+<strong>CSS animaties oefening 1</strong><br>
+<img src="../Elize-WA-Paddenburg/readme-images/CSS animaties oefening 2.png" alt="CSS animaties oefening 2" width="300"> <br>
+
+Ik heb alleen oefening 1 en 2 voor een deel gedaan om mezelf te orienteren met hoe de animaties werken. Mocht ik in de toekomst ver genoeg zijn met mijn websites dat ik hier tijd voor heb, dan zal ik het practicum nog eens doornemen.
+
+</details>
+
+<details>
+<summary>18 dec Sprint 3 Lesdag 3 </summary>
 
 #### Workshop seizoensgroetjes
 
