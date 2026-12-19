@@ -1,7 +1,38 @@
 # Learning Log van Elize
 
 <details>
-<summary>19 dec Sprint 3 Variabele fonts, CSS animaties</summary>
+<summary>19 dec Sprint 3 Formulier styling, Achtergrond image, Variabele fonts, CSS animaties</summary>
+
+#### Background image
+
+```css
+html {
+  color-scheme: light dark;
+
+  --background-pattern: light-dark(
+    url("../images/WA%21%20light%20mode.svg"),
+    url("../images/WA%21%20dark%20mode.svg")
+  );
+}
+
+body {
+  background-color: var(--background);
+  background-image: var(--background-pattern);
+  background-repeat: repeat;
+  background-size: 30px 30px;
+  background-position: top left;
+  background-attachment: fixed;
+}
+```
+
+<img src="../Elize-WA-Paddenburg/readme-images/Background image WA!.png" alt="Background image WA!" width="500"> <br>
+Alleen loop ik ertegenaan dat de ruimte tussen de afbeeldingen niet groot genoeg is.
+
+#### Formulier styling
+
+<img src="../Elize-WA-Paddenburg/readme-images/Formulier styling.png" alt="Formulier styling" width="300"> <br>
+
+Het formulier heeft nu kleur. De border om de "legend" tekst moet wijder omdat er nu een lelijk gat zit tussen de border van het hele formulier. Daarnaast zie ik dat de achtergrond nu echt veel te druk is. Dus daar moet ik ook nog naar kijken. Misschien dat de kleur lichter moet van de WA! tekst en meer ruimte tussen de afbeeldingen.
 
 #### Practicum variabele fonts
 
