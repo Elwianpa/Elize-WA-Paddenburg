@@ -1,6 +1,13 @@
 # Learning Log van Elize
 
 <details>
+<summary>20 dec Sprint 3</summary>
+
+- In plaats van allerlei aparte grids voor de sections --> 1 main grid maken
+
+</details>
+
+<details>
 <summary>19 dec Sprint 3 Formulier styling, Achtergrond image, Variabele fonts, CSS animaties</summary>
 
 #### Background image
@@ -174,7 +181,24 @@ Ik heb alleen oefening 1 en 2 voor een deel gedaan om mezelf te orienteren met h
 </details>
 
 <details>
-<summary>18 dec Sprint 3 Lesdag 3 </summary>
+<summary>18 dec Sprint 3 Lesdag 3 + Feedback</summary>
+
+#### Feedback Diederik + Studentassistent
+
+Lyrics opdracht:
+
+- In plaats van allerlei aparte grids voor de sections --> 1 main grid maken
+- Stippen tussen YMCA past wel!
+- Kleur gebruiken, past bij het nummer. Vrolijkheid en verschillende mensen.
+- Titel duidelijker dat het los staat van de tekst.
+- HAPPY --> in stukjes.
+- Young man is een goed ritme. Grote regelafstand --> maakt het te lang --> I said is een soort tussenzin. Misschien kan dat tussen "Young man" en de andere zin. (de ruimte tussen 2 kolommen).
+
+Website:
+
+- Overflow: ergens staat een width waardoor je zijwaards moet scrollen
+- Max-width: 30 em; weghalen bij de main. Alleen bij section gebruiken (gezien via inspecteren door studentassistent)
+- Text-shadow blur anders staat die shaduw te druk in de speech bubble (al aangepast).
 
 #### Workshop seizoensgroetjes
 
