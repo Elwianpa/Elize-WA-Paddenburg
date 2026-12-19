@@ -3,7 +3,21 @@
 <details>
 <summary>20 dec Sprint 3</summary>
 
+Van feedback:
+<br><br>
+Lyrics opdracht:
+
 - In plaats van allerlei aparte grids voor de sections --> 1 main grid maken
+- Stippen tussen YMCA past wel!
+- Kleur gebruiken, past bij het nummer. Vrolijkheid en verschillende mensen.
+- Titel duidelijker dat het los staat van de tekst.
+- HAPPY --> in stukjes.
+- Young man is een goed ritme. Grote regelafstand --> maakt het te lang --> I said is een soort tussenzin. Misschien kan dat tussen "Young man" en de andere zin. (de ruimte tussen 2 kolommen).
+
+Website:
+
+- Afbeelding van kaarten relative maken aan de box (position?)
+- Eerst mobiel fixen, van klein naar groot is makkelijker!
 
 </details>
 
@@ -196,9 +210,11 @@ Lyrics opdracht:
 
 Website:
 
-- Overflow: ergens staat een width waardoor je zijwaards moet scrollen
-- Max-width: 30 em; weghalen bij de main. Alleen bij section gebruiken (gezien via inspecteren door studentassistent)
+- Overflow: ergens staat een width waardoor je zijwaards moet scrollen (al aangepast).
+- Max-width: 30 em; weghalen bij de main. Alleen bij section gebruiken (gezien via inspecteren door studentassistent) (al aangepast).
 - Text-shadow blur anders staat die shaduw te druk in de speech bubble (al aangepast).
+- Afbeelding van kaarten relative maken aan de box (position?)
+- Eerst mobiel fixen, van klein naar groot is makkelijker!
 
 #### Workshop seizoensgroetjes
 
