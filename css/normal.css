@@ -23,6 +23,11 @@
 html {
   color-scheme: light dark;
 
+  --background-pattern: light-dark(
+    url("../images/WA%21%20light%20mode.svg"),
+    url("../images/WA%21%20dark%20mode.svg")
+  );
+
   /* jouw thema's - light en dark */
   --background: light-dark(Lavender, #4b0082);
   --dots: light-dark(#fab0e6, #e763b6);
@@ -90,11 +95,20 @@ body {
   margin: --whitespace-s;
   /* background voor de body */
 
-  /* jouw kleurtjes en styling */
   background-color: var(--background);
+  background-image: var(--background-pattern);
+  background-repeat: repeat;
+  background-size: 30px 30px;
+  background-position: top left;
+  background-attachment: fixed;
+
+  /* jouw kleurtjes en styling */
+  /* old background dots*/
+  /* background-color: var(--background);
   background-image: radial-gradient(var(--dots) 2px, transparent 1.5px);
   background-size: 18px 18px;
-  background-attachment: fixed;
+  background-attachment: fixed; */
+
   /* color voor alle tekst */
   color: var(--color);
   /* border-color voor de body */
