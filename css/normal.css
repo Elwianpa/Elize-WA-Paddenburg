@@ -88,6 +88,8 @@ html {
   --bg-valid: yellow;
   --highlight-valid: green;
   --highlight-invalid: deeppink;
+
+  --fluid-200-600: clamp(200px, 36.3636px + 45.4545vw, 600px);
 }
 
 body {
@@ -220,6 +222,7 @@ main {
 **************************/
 
 h1:nth-of-type(1) {
+  justify-content: center;
   font-size: calc(pow(var(--factor), 3) * 1rem);
   position: relative;
   font-family: comic-relief;
@@ -228,16 +231,19 @@ h1:nth-of-type(1) {
   line-height: 40px;
   text-shadow: 5px 5px 4px mediumvioletred;
   padding: 25px 50px;
-  width: 400px;
+  width: min(400px, 90%);
+  box-sizing: border-box;
   border: 2px solid #e763b6;
   box-shadow:
     5px 5px 0 #c71585,
     10px 10px 0 #c71585,
     15px 15px 0 #c71585;
   border-radius: 30px;
-  display: inline-block;
+  display: block;
+  margin-inline: auto;
   background-color: #e763b6;
   z-index: 1;
+  margin-bottom: clamp(180px, 25vw, 300px);
 }
 
 h1:nth-of-type(1)::after {
@@ -258,10 +264,11 @@ h1:nth-of-type(1)::after {
 **************************/
 
 .hyrax-image {
-  position: relative;
-  transform: translate(210px, -250px);
-  margin-bottom: -250px;
-  --fluid-200-600: clamp(200px, 36.3636px + 45.4545vw, 600px);
+  position: absolute;
+  width: var(--fluid-200-600);
+  height: auto;
+  right: -5px;
+  z-index: 2;
 }
 
 /**************************
