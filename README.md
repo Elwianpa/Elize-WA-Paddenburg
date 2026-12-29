@@ -1,6 +1,139 @@
 # Learning Log van Elize
 
 <details>
+<summary>30 dec Sprint 3 Toegankelijkheidstesten</summary>
+
+### Check-out
+
+- Waar staat WCAG en A11y voor?
+
+- Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen?
+
+- Met welke beperking rekening houden vind je het meest lastig?
+  Vind je dat je beperkt wordt in wat je kunt ontwerpen?
+  Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden?
+
+  </details>
+
+<details>
+<summary>29 dex Sprint 3 HTML Valideren (begin), Positions e Dialogs practicum, Bi-weekly Geek 2</summary>
+
+### HTML valideren
+
+Deze website validator.w3.org/nu is momenteel niet bruikbaar, daarom zal ik dit later doen. Ik heb de opdracht helemaal doorgenomen dus ik begrijp wel wat de bedoeling is en ik ben blij dat dit bestaat zodat ik kan checken of er geen fouten zijn in mijn code en ze anders verbeteren.
+
+1. Ga naar validator.w3.org/nu. Daar vind je de HTML-validator van het W3C, die toetst jouw HTML aan de living standard van de WHATWG (Web Hypertext Application Technology Working Group). Nb. De HTML-validator kijkt niet naar je stylesheets. CSS valideer je apart via jigsaw.w3.org/css-validator (dat hoef je vandaag niet te doen).
+2. Bepaal de invoermethode. Er zijn drie opties.
+   Validate by URL is voor jouw live-site de beste: de validator haalt de pagina op zoals een browser dat doet, via de URL, en neemt daarbij ook de door de server (GitHub/Codeberg) geleverde Content-Type en character encoding.
+   Validate by File Upload gebruik je voor lokaal werk dat nog niet online staat.
+   Validate by Direct Input is voor een fragment dat je snel wilt checken. Let op dat je dan zelf een complete documentstructuur moet plakken, anders valideer je vooral je eigen knip- en plakfout.
+3. Leer te onderscheiden tussen Error, Warning en Info.
+   Een Error is een schending van de specificatie: ongeldige nesting, een ontbrekend verplicht attribuut, een dubbele id. Die MOET je oplossen.
+   Een Warning signaleert iets wat technisch is toegestaan maar bijna altijd onbedoeld is, bijvoorbeeld een section zonder heading. Warnings wil je doorgaans ook oplossen tenzij je weet wat je doet. Vraag bij twijfel even een docent of studentassistent om hulp.
+   Een Info is een stijlopmerking, zoals een overbodig type-attribuut op een script.
+4. Los fouten van boven naar beneden op. De parser werkt sequentieel en herstelt zelf van fouten, waardoor één probleem vaak een heleboel vervolgmeldingen veroorzaakt. Een niet-gesloten div op regel 40 kan twintig meldingen verderop opleveren. Fiks dus de bovenste fout, valideer opnieuw, en kijk pas dan verder. Een lijst van dertig errors is zelden dertig problemen.
+5. Herhaal tot je nul errors over hebt. Valideer opnieuw na elke ronde aanpassingen. Streef naar nul errors. Warnings mag je beargumenteerd laten staan, maar weet dan wel waarom, en leg die afweging vast in je Learning-Log als het een bewuste keuze is.
+
+### Position en Dialogs Practicum
+
+Oefening 1: Positions <br>
+<img src="../Elize-WA-Paddenburg/readme-images/Positions oef 1.png" alt="Positions oef 1" width="500"> <br>
+
+Handig om te onthouden:
+
+```css
+/**********/
+/* HEADER */
+/**********/
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(4px);
+}
+
+/************************/
+/* BUTTON IN HET HOEKJE */
+/************************/
+
+main button {
+  position: fixed;
+  right: var(--whitespace);
+  bottom: var(--whitespace);
+  z-index: 10;
+}
+
+/************************/
+/* EERSTE AFBEELDING/H3 */
+/************************/
+
+li:nth-of-type(1) {
+  position: relative;
+}
+
+li:nth-of-type(1) h3 {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+/************************/
+/* TWEEDE AFBEELDING/H3 */
+/************************/
+
+li:nth-of-type(2) {
+  position: relative;
+}
+
+li:nth-of-type(2) h3 {
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+}
+```
+
+Oefening 2: Dialogs en Modals <br>
+<img src="../Elize-WA-Paddenburg/readme-images/Dialogs oef 2.png" alt="Dialogs oef 2" width="500"> <br>
+Verschil:
+
+- Dialogs hoef je niet weg te klikken om de site te blijven gebruiken
+- Modals moet je wegklikken voordat je de rest van de site kan gebruiken.
+- https://blog.webdevsimplified.com/2023-04/html-dialog/
+
+```css
+header dialog::backdrop {
+  /* STAP 2. */
+  /* JOUW CODE HIER */
+  /* background-color en backdrop-filter */
+  background-color: #f099;
+  backdrop-filter: blur(0.5em);
+}
+
+/* bonus */
+/* zodat de content onder de dialog niet kan scrollen */
+html:has(header dialog:open) {
+  overflow: clip;
+  scrollbar-gutter: stable;
+}
+```
+
+Dialogs zijn fancy maar ik ben er nog niet aan toe met mijn eigen website. Dit is de eerste keer programmeren voor mij dus ik vind dit voor nu nog een stap te ver. Maar ik zal het opslaan voor in de toekomst.
+
+### Bi-weekly geek 2
+
+"Is internettoegang een mensenrecht?" of "Zijn overheden verantwoordelijk voor de betrouwbaarheid van het internet?"
+
+- ChatGPT faces tougher rules under EU online safety regime
+- https://www.euronews.com/2026/07/27/ai-chatbots-citing-russian-propaganda-sourced-from-eu-sanctioned-outlet
+- https://www.youtube.com/watch?v=HRvbrsXKY74
+
+Het is een moeilijke kwestie of internettoegang een mensenrecht is of overheden verantwoordelijk zijn voor het internet. Ik denk persoonlijk dat het wel belangrijk is dat overheden zich ermee bemoeien omdat iedereen er tegenwoordig op zit. Deze bronnen laten zien dat het best gevaarlijk kan zijn in welke bubbel je terecht komt. Dit maakt het lastig. Het is belangrijk voor iedereen om kritisch na te denken en onderzoek te doen voordat ze iets blindelings gaan geloven. Ik vind wel dat de overheid tot een bepaald punt verantwoordelijk is om het veiliger te maken voor iedereen omdat het een grote impact heeft op de maatschappij waar de overheid over gaat. Of het een mensenrecht is, is een ander ding. Iedereen die het kan betalen kan het gebruiken, maar het is niet een basisbehoefte om te leven. Mogelijk in de toekomst wel om een sociaal bestaan te kunnen hebben.
+
+</details>
+
+<details>
 <summary>20 dec Sprint 3</summary>
 
 Van feedback:
