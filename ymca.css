@@ -1,7 +1,9 @@
 /* MARK: fonts */
 @font-face {
-  font-family: "Seraphs";
-  src: url("font/SeraphsVF.woff2") format("woff2"); /* Modern Browsers */
+  font-family: "dynapuff";
+  src: url("../fonts/DynaPuff-VariableFont.ttf");
+  font-weight: 400;
+  font-style: normal;
 }
 /* MARK: Header */
 header {
@@ -18,8 +20,21 @@ header {
 
 /* MARK: Body */
 body {
-  font-family: "Seraphs";
+  font-family: "dynapuff";
+  background: linear-gradient(
+    45deg,
+    #ffadad,
+    #ffd6a5,
+    #fdffb6,
+    #caffbf,
+    #9bf6ff,
+    #a0c4ff,
+    #bdb2ff,
+    #ffc6ff,
+    #ffadad
+  );
 }
+/* https://stackoverflow.com/questions/56418763/creating-the-perfect-rainbow-gradient-in-css */
 
 /* MARK: Section 1 */
 section:nth-of-type(1) {

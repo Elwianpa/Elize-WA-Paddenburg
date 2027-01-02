@@ -3,6 +3,9 @@
 <details>
 <summary>1-2 januari Sprint 3 Responsive maken</summary>
 
+- YMCA --> meer kleur gegeven op basis van feedback.
+- Ik kan validator.org nog steeds niet gebruiken, het is nog steeds under maintenance.
+
 Aanpassingen:
 cropped-screaminghyrax.svg in image folder.
 
@@ -30,6 +33,8 @@ Probleem header alles moet altijd te zien zijn en klikbaar zijn:
 Onder ongeveer 495px is de maan van dark theme niet meer aan te klikken.
 Kleinste schermbreedte om rekening mee te houden 320px. https://duitdesign.com/what-is-the-smallest-screen-size-you-should-design-for.html https://ux.stackexchange.com/questions/53911/what-is-the-smallest-screen-size-you-design-for
 Header design voor 320px dat groter wordt aan de hand van de scherm breedte.
+
+</details>
 
 <details>
 <summary>30 dec Sprint 3 Toegankelijkheidstesten</summary>
