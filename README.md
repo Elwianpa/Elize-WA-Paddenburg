@@ -1,6 +1,37 @@
 # Learning Log van Elize
 
 <details>
+<summary>1-2 januari Sprint 3 Responsive maken</summary>
+
+Aanpassingen:
+cropped-screaminghyrax.svg in image folder.
+
+Probleem Hyrax positie tov speechbubbel:
+Eerst loze ruimte uit afbeelding gecropped, daarna speechbubbel en hyrax afbeelding in een grid gezet zodat ze altijd bij elkaar blijven. * MARK: Section welkomgrid toegevoegd.
+Margin onder de speechbubbel weggehaald. /*margin-bottom: clamp(180px, 25vw, 300px);\*/
+Pijl van speechbubbel verplaatst naar links vanwege nieuwe positie. right: 35px; -> left: 35px;
+
+- MARK: Section Hyrax Image niet meer nodig vanwege controle via grid.
+
+Probleem speech bubble centreren:
+Bij screen resize blijft margin-left en margin-right hangen op 363px. Daarboven en onder 48px werkt het zoals gewenst.
+Dit 48px overspring punt valt samen met het moment dat de informatiekaartjes van 2 naast elkaar naar alles onder elkaar gaat.
+Boven 363px komt er meer ruimte tussen de 2 informatiekaartjes die naast elkaar staan.
+De kaarten onder elkaar zetten voordat margin-left 363px wordt bereikt zou het moeten oplossen.
+Twee verticale infokaarten naast elkaar wanneer screensize onder 1210px komt? Dat is het moment waarbij 2 infokaarten niet meer horizontaal naast elkaar passen.
+
+Probleem afbeeldingen infokaartjes buiten kader bij verticaal:
+Afbeeldingen, paragraaf en link positie gebruiken dezelfde breedte als de max-width van de li, maar er wordt geen rekening gehouden met de marge en padding van het grid van ul.
+De border is 8px en de padding 16px aan beide kanten van de afbeelding -> 2\*24= 48px van max-width afhalen.
+Ipv bij img, p en a de max-width te veranderen, kan de max-width van het li op max-width: calc(16em - 1,5em); worden gezet en wordt deze waarde door de onderliggende onderdelen inherit.
+ul heeft ook nog een max-width nodig afhankelijk van de verschillende beeldgroottes. (Misschien ook minder padding links bij kleine beeldschermen?)
+
+Probleem header alles moet altijd te zien zijn en klikbaar zijn:
+Onder ongeveer 495px is de maan van dark theme niet meer aan te klikken.
+Kleinste schermbreedte om rekening mee te houden 320px. https://duitdesign.com/what-is-the-smallest-screen-size-you-should-design-for.html https://ux.stackexchange.com/questions/53911/what-is-the-smallest-screen-size-you-design-for
+Header design voor 320px dat groter wordt aan de hand van de scherm breedte.
+
+<details>
 <summary>30 dec Sprint 3 Toegankelijkheidstesten</summary>
 
 ### Check-out

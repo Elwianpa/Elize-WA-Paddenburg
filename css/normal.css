@@ -150,42 +150,61 @@ nav a[aria-current="page"] {
 * MARK: Header
 **************************/
 
-header {
+/*header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   background-color: var(--header-color);
   padding: 15px 30px;
-}
+}*/
 
 header h2 {
   color: var(--header-text);
+  font-size: clamp(
+    1rem,
+    0.7955rem + 0.9091vw,
+    1.5rem
+  ); /* @link https://utopia.fyi/clamp/calculator?a=360,1240,16—24 */
 }
 
 nav {
-  display: flex;
+  display: grid;
+  grid-template-rows: 1fr 1fr; /*mobile-first, bij klein scherm twee rijen*/
+  grid-template-columns: auto max-content;
   gap: 15px;
   align-items: center;
+  background-color: var(--header-color);
+  padding: 15px 30px;
+
+  @media (min-width: 600px) {
+    /*bij genoeg schermbreedte past hele header op 1 regel*/
+    grid-template-rows: 1fr;
+    grid-template-columns: auto auto auto max-content;
+  }
 }
 
 nav a {
   color: var(--header-text);
   text-decoration: none;
-  font-size: 16px;
+  font-size: clamp(
+    0.875rem,
+    0.8239rem + 0.2273vw,
+    1rem
+  ); /* @link https://utopia.fyi/clamp/calculator?a=360,1240,14—16 */
 }
 
 nav a:hover {
   color: var(--header-hover);
 }
 
-label {
+nav label {
   display: flex;
-  align-items: center;
   font-family: "Geist";
   cursor: pointer;
   font-size: 24px;
   padding: 8px;
   border-radius: 8px;
+  margin-block-end: 0;
 }
 
 /* Highlight selected emoji */
@@ -195,6 +214,27 @@ label:has(input:checked) {
 
 label:hover {
   background: var(--header-hover);
+}
+
+#light-dark-icons {
+  display: grid;
+  grid-template-columns: max-content max-content max-content; /*even breed als de icoontjes*/
+
+  @media (min-width: 600px) {
+    grid-column-start: 4; /*light, dark en auto icoontjes aan rechterkant van het scherm houden, column 3 is flex ruimte*/
+  }
+}
+
+#website-links {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 1.5em;
+
+  @media (max-width: 600px) {
+    /*bij genoeg schermbreedte past hele header op 1 regel*/
+    grid-row-start: 2;
+    grid-column-end: span 2; /*https://www.w3schools.com/cssref/pr_grid-column-end.php*/
+  }
 }
 
 /**************************
@@ -243,14 +283,14 @@ h1:nth-of-type(1) {
   margin-inline: auto;
   background-color: #e763b6;
   z-index: 1;
-  margin-bottom: clamp(180px, 25vw, 300px);
+  /*margin-bottom: clamp(180px, 25vw, 300px);*/
 }
 
 h1:nth-of-type(1)::after {
   content: "";
   position: absolute;
   bottom: -30px;
-  right: 35px;
+  left: 35px;
   width: 0;
   height: 0;
   border-top: 30px solid #e763b6;
@@ -262,40 +302,73 @@ h1:nth-of-type(1)::after {
 /**************************
 * MARK: Section Hyrax Image
 **************************/
-
+/*
 .hyrax-image {
   position: absolute;
   width: var(--fluid-200-600);
   height: auto;
   right: -5px;
   z-index: 2;
+}*/
+
+/**************************
+* MARK: Section welkomgrid
+**************************/
+
+#welkomgrid {
+  ul {
+    display: grid;
+    margin: auto; /*automatisch dezelfde margin links en rechts waardoor het in het midden blijft.*/
+    padding-inline-start: 0px;
+    list-style-type: none;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    max-width: max-content;
+    max-height: max-content;
+  }
+
+  img {
+    max-height: 330px;
+    height: auto; /*afbeelding automatisch groter bij grotere scherm, tot een max van 330px.*/
+  }
 }
 
 /**************************
 * MARK: Section Responsive Card
 **************************/
+
 #informatiekaarten {
   ul {
     display: grid;
-    grid-template-columns: 1fr;
-
-    @media (width > 38em) {
-      grid-template-columns: 1fr 1fr;
-    }
-
+    margin: auto;
+    padding-inline-start: 0px;
+    column-gap: 1em;
     gap: 1em;
     list-style-type: none; /*Haalt bulletpoints weg*/
+
+    max-width: 350px; /*mobile first, dus layout voor onder 600px breed is default*/
+    grid-template-columns: 1fr;
+
+    @media (min-width: 600px) and (max-width: 1200px) {
+      /*https://stackoverflow.com/questions/14008781/media-queries-in-between-two-widths*/
+      max-width: 576px;
+    }
+
+    @media (min-width: 1201px) {
+      /*1201px zodat er geen overlap is met de bovenstaande max-width: 1200px*/
+      max-width: 1200px;
+      grid-template-columns: 1fr 1fr; /*bij genoeg schermbreedte twee horizontale infokaarten naast elkaar*/
+    }
   }
 
   li {
     display: grid;
-    grid-template-columns: 16em;
+    grid-template-columns: 1fr;
     row-gap: 0.5em;
-    max-width: 16em;
     position: relative;
 
-    @media (width > 38em) {
-      grid-template-columns: 16em 16em;
+    @media (min-width: 600px) {
+      grid-template-columns: 1fr 1fr;
       grid-template-rows: max-content 1fr max-content;
       column-gap: 1em;
       max-width: max-content;
@@ -310,16 +383,17 @@ h1:nth-of-type(1)::after {
   }
 
   li img {
+    margin-top: var(--whitespace-xs);
     grid-row-start: 1;
     grid-column-start: 1;
 
-    @media (width > 38em) {
+    @media (width > 600px) {
       grid-row-end: 4;
     }
 
     display: block;
     border-radius: 2.5em 0 0;
-    width: 100%;
+    /*max-width: calc(100% - 48px);*/
   }
 
   li h2 {
@@ -333,14 +407,14 @@ h1:nth-of-type(1)::after {
   li p {
     margin-block: 0;
     text-wrap: pretty;
-    width: fit-content;
+    /*width: calc(100% - 48px);*/
   }
 
   li a {
     justify-self: right;
     color: var(--link-color);
 
-    @media (width > 38em) {
+    @media (min-width: 600px) {
       justify-self: left;
     }
   }
